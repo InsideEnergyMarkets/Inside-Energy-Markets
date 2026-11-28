@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T14:55:32.080364Z",
+  "updated_at": "2026-11-28T23:14:44.378288Z",
   "brent": {
     "price_usd": 95.27,
     "date": "2026-11-27",
@@ -33,7 +33,7 @@
     "change_pct": -3.4
   },
   "peg": {
-    "price_eur_mwh": 84.98,
+    "price_eur_mwh": 84.49,
     "date": "2026-11-28",
     "unit": "EUR/MWh",
     "source": "NaTran",
@@ -41,32 +41,31 @@
     "date_label_en": "Average on Sat 28/11",
     "prev_value": 82.38,
     "prev_date": "2026-11-27",
-    "change_pct": 3.2
+    "change_pct": 2.6
   },
   "mix_france": {
-    "date_heure": "2026-11-28T14:30:00+00:00",
+    "date_heure": "2026-11-28T22:45:00+00:00",
     "shares": {
-      "nucleaire": 64.9,
-      "eolien": 11.0,
-      "solaire": 8.9,
-      "hydraulique": 7.4,
-      "gaz": 6.4,
-      "bioenergies": 1.4
+      "nucleaire": 70.0,
+      "eolien": 13.4,
+      "hydraulique": 7.6,
+      "gaz": 7.5,
+      "bioenergies": 1.5
     },
     "top_source": "nucleaire",
-    "top_share": 64.9,
-    "co2_intensity": 35
+    "top_share": 70.0,
+    "co2_intensity": 40
   },
   "spot_price_france": {
-    "price_eur_mwh": 201.26,
-    "date": "2026-11-28",
-    "date_label": "Moyenne du sam. 28/11",
-    "date_label_en": "Average for Sat 28/11",
+    "price_eur_mwh": 203.79,
+    "date": "2026-11-29",
+    "date_label": "Moyenne du dim. 29/11",
+    "date_label_en": "Average for Sun 29/11",
     "unit": "EUR/MWh, moyenne journalière",
     "source": "RTE",
-    "prev_value": 299.05,
-    "prev_date": "2026-11-27",
-    "change_pct": -32.7
+    "prev_value": 201.26,
+    "prev_date": "2026-11-28",
+    "change_pct": 1.3
   },
   "chokepoints": {
     "hormuz": {

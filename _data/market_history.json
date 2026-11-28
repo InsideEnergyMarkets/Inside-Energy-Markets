@@ -1080,14 +1080,18 @@
     "spot_eur_mwh": 201.26,
     "spot_source": "RTE",
     "mix_shares": {
-      "nucleaire": 64.9,
-      "eolien": 11.0,
-      "solaire": 8.9,
-      "hydraulique": 7.4,
-      "gaz": 6.4,
-      "bioenergies": 1.4
+      "nucleaire": 70.0,
+      "eolien": 13.4,
+      "hydraulique": 7.6,
+      "gaz": 7.5,
+      "bioenergies": 1.5
     },
-    "peg_eur_mwh": 84.98,
+    "peg_eur_mwh": 84.49,
     "peg_source": "NaTran"
+  },
+  {
+    "date": "2026-11-29",
+    "spot_eur_mwh": 203.79,
+    "spot_source": "RTE"
   }
 ]
