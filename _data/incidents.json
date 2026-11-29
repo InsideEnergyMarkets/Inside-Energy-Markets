@@ -1,27 +1,55 @@
 {
- "updated_at": "2026-11-27T19:36:27+00:00",
+ "updated_at": "2026-11-29T13:41:31+00:00",
  "stats": {
-  "total_30d": 40,
-  "attacks_30d": 30,
+  "total_30d": 39,
+  "attacks_30d": 28,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 26
+    "n": 23
    },
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 4
+    "n": 5
    },
    {
-    "place": "Sud du golfe Persique",
-    "place_en": "Southern Arabian Gulf",
+    "place": "Golfe d'Aden",
+    "place_en": "Gulf of Aden",
     "n": 3
    }
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-225",
+   "number": 225,
+   "date": "2026-11-28T06:30:00Z",
+   "type": "Hijack",
+   "lat": 12.9333,
+   "lon": 48.7667,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 64NM southwest of BALHAF Yemen. The Master of a cargo ship reports being boarded by armed unauthorised persons in position 12°55N 048°04E at 0630UTC."
+  },
+  {
+   "id": "UKMTO-2026-224",
+   "number": 224,
+   "date": "2026-11-26T12:00:00Z",
+   "type": "Advisory",
+   "lat": 24.7167,
+   "lon": 57.2,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident involving a cargo vessel and military forces in the Gulf of Oman. Vessels are advised to consider the latest maritime security information and maintain awareness of the evolving operational environment."
+  },
   {
    "id": "UKMTO-2026-222",
    "number": 222,
