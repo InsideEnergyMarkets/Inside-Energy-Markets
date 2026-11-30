@@ -1,19 +1,40 @@
 {
- "updated_at": "2026-11-30T03:39:21+00:00",
+ "updated_at": "2026-11-30T16:00:28+00:00",
  "items": [
   {
-   "title": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+   "title": "Comment la Corée du Nord tente d’affirmer son statut de « puissance nucléaire »",
+   "url": "https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html",
    "source": "Le Monde",
    "lang": "fr",
-   "date": "2026-11-29T19:11:09+00:00"
+   "date": "2026-11-30T10:56:24+00:00"
   },
   {
-   "title": "Projet pétrolier au large des îles Malouines : le Tribunal international du droit de la mer rejette la demande de blocage de l’Argentine",
-   "url": "https://www.lemonde.fr/international/article/2026/11/28/projet-petrolier-au-large-des-iles-malouines-le-tribunal-international-du-droit-de-la-mer-rejette-la-demande-de-blocage-de-l-argentine_6816110_3210.html",
+   "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
+   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-11-30T10:53:11+00:00"
+  },
+  {
+   "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/avec-une-nouvelle-usine-de-pompes-a-chaleur-en-france-atlantic-mise-sur-la-tendance-de-fond-de-l-electrification_6816620_3234.html",
    "source": "Le Monde",
    "lang": "fr",
-   "date": "2026-11-28T13:21:59+00:00"
+   "date": "2026-11-30T10:33:39+00:00"
+  },
+  {
+   "title": "IA : l’essor exponentiel des data centers en Ile-de-France devient un enjeu énergétique et environnemental majeur",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/30/ia-comment-l-essor-exponentiel-des-data-centers-en-ile-de-france-devient-un-enjeu-energetique-et-environnemental-majeur_6816599_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-11-30T05:00:17+00:00"
+  },
+  {
+   "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
+   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-11-29T23:00:00+00:00"
   },
   {
    "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -21,13 +42,6 @@
    "source": "EIA",
    "lang": "en",
    "date": "2026-11-27T14:00:00+00:00"
-  },
-  {
-   "title": "« Les vents contraires du transport maritime mondial font un vainqueur : le fret aérien »",
-   "url": "https://www.lemonde.fr/economie/article/2026/11/27/les-vents-contraires-du-transport-maritime-mondial-font-un-vainqueur-le-fret-aerien_6815827_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-11-27T09:30:07+00:00"
   },
   {
    "title": "Accord sur l’électricité Suisse-UE : en finir avec le pilotage à l’aveugle ?",
@@ -63,20 +77,6 @@
    "source": "BBC",
    "lang": "en",
    "date": "2026-11-25T22:18:06+00:00"
-  },
-  {
-   "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
-   "source": "EIA",
-   "lang": "en",
-   "date": "2026-11-25T14:00:00+00:00"
-  },
-  {
-   "title": "From the archive: Dismantling Sellafield: the epic task of shutting down a nuclear site – podcast",
-   "url": "https://www.theguardian.com/news/audio/2026/nov/25/from-the-archive-dismantling-sellafield-the-epic-task-of-shutting-down-a-nuclear-site-podcast",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-11-25T05:00:07+00:00"
   }
  ]
 }
