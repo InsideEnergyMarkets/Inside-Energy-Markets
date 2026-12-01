@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-11-30T03:39:21+00:00",
+ "updated_at": "2026-12-01T07:11:53+00:00",
  "stats": {
-  "total_30d": 37,
-  "attacks_30d": 26,
+  "total_30d": 39,
+  "attacks_30d": 29,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 22
+    "n": 25
    },
    {
     "place": "Golfe d'Oman",
@@ -22,6 +22,48 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-228",
+   "number": 228,
+   "date": "2026-11-30T14:20:00Z",
+   "type": "Attack",
+   "lat": 26.3183,
+   "lon": 56.2367,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident 6NM north of Khasab, Oman. A Tanker was struck by an unknown projectile during an outbound transit of the Strait of Hormuz."
+  },
+  {
+   "id": "UKMTO-2026-227",
+   "number": 227,
+   "date": "2026-11-28T23:00:00Z",
+   "type": "Attack",
+   "lat": 25.6833,
+   "lon": 56.45,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tug",
+   "vessel_type_en": "Tug",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident 10NM northeast of Dibba, United Arab Emirates. A Tug has been struck on the port side by an unknown projectile in the Strait of Hormuz."
+  },
+  {
+   "id": "UKMTO-2026-226",
+   "number": 226,
+   "date": "2026-11-28T21:00:00Z",
+   "type": "Attack",
+   "lat": 26.1333,
+   "lon": 56.55,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident 13NM northeast of Limah, Oman. A Tanker has been struck on the port side by an unknown projectile whilst transiting outbound in the Strait of Hormuz."
+  },
   {
    "id": "UKMTO-2026-225",
    "number": 225,

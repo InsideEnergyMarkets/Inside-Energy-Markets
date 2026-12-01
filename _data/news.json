@@ -1,19 +1,12 @@
 {
- "updated_at": "2026-11-30T16:00:28+00:00",
+ "updated_at": "2026-12-01T07:11:52+00:00",
  "items": [
   {
-   "title": "Comment la Corée du Nord tente d’affirmer son statut de « puissance nucléaire »",
-   "url": "https://www.lemonde.fr/international/article/2026/11/30/comment-la-coree-du-nord-tente-d-affirmer-son-statut-de-puissance-nucleaire_6816626_3210.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-11-30T10:56:24+00:00"
-  },
-  {
-   "title": "Is Iran carrying out double-tap attacks on ships passing through Hormuz?",
-   "url": "https://www.aljazeera.com/news/2026/11/30/is-iran-carrying-out-double-tap-attacks-on-ships-passing-through-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "California is a large and changing fuel market",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+   "source": "EIA",
    "lang": "en",
-   "date": "2026-11-30T10:53:11+00:00"
+   "date": "2026-11-30T14:00:00+00:00"
   },
   {
    "title": "Avec une nouvelle usine de pompes à chaleur en France, Atlantic mise sur la « tendance de fond » de l’électrification",
@@ -30,11 +23,18 @@
    "date": "2026-11-30T05:00:17+00:00"
   },
   {
-   "title": "Commission approves €5.5 billion Finnish State aid scheme to support clean industrial investments",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2607",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-11-29T23:00:00+00:00"
+   "title": "La décarbonation mondiale face au noyau dur des pays du Sud",
+   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/la-decarbonation-mondiale-face-au-noyau-dur-des-pays-du-sud",
+   "source": "Connaissance des Énergies",
+   "lang": "fr",
+   "date": "2026-11-30T00:00:00+00:00"
+  },
+  {
+   "title": "L’OPEP+, en proie à des divisions internes, reporte sa décision sur les quotas de production de pétrole",
+   "url": "https://www.lemonde.fr/economie/article/2026/11/29/l-opep-en-proie-a-des-divisions-internes-reporte-sa-decision-sur-les-quotas-de-production-de-petrole_6816382_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-11-29T19:11:09+00:00"
   },
   {
    "title": "Global electricity generation more than doubled from 2000 to 2025",
@@ -56,27 +56,6 @@
    "source": "BBC",
    "lang": "en",
    "date": "2026-11-26T12:16:06+00:00"
-  },
-  {
-   "title": "EPR2 : le partage de souveraineté comme prix à payer",
-   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/epr2-le-partage-de-souverainete-comme-prix-a-payer",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-11-26T00:00:00+00:00"
-  },
-  {
-   "title": "Mark your calendars: European Sustainable Energy Week 23-25 June 2027",
-   "url": "https://energy.ec.europa.eu/news/mark-your-calendars-european-sustainable-energy-week-23-25-june-2027-2026-11-26_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-11-25T23:00:00+00:00"
-  },
-  {
-   "title": "Thirty-one killed in massive fire as fuel tanker crashes on Cairo highway",
-   "url": "https://www.bbc.co.uk/news/articles/cqy7rn30v314o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "lang": "en",
-   "date": "2026-11-25T22:18:06+00:00"
   }
  ]
 }
