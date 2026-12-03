@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-02T06:02:45+00:00",
+ "updated_at": "2026-12-03T08:04:45+00:00",
  "stats": {
   "total_30d": 37,
   "attacks_30d": 27,
@@ -22,6 +22,20 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-229",
+   "number": 229,
+   "date": "2026-12-02T13:00:00Z",
+   "type": "Attack",
+   "lat": 26.5667,
+   "lon": 56.4833,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "LNG TKR",
+   "summary": "UKMTO has received a verified report of an incident involving an LNG Tanker struck by an unknown projectile whilst transiting outbound the Strait of Hormuz. Crew are reported safe."
+  },
   {
    "id": "UKMTO-2026-228",
    "number": 228,
