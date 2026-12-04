@@ -1,26 +1,54 @@
 {
- "updated_at": "2026-12-03T08:04:45+00:00",
+ "updated_at": "2026-12-04T06:52:44+00:00",
  "items": [
   {
-   "title": "L’accord Trump-Poutine sur la livraison de gazole russe aux Etats-Unis tombe à l’eau",
-   "url": "https://www.lemonde.fr/international/article/2026/12/03/l-accord-trump-poutine-sur-la-livraison-de-gazole-russe-aux-etats-unis-tombe-a-l-eau_6817841_3210.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-03T08:00:10+00:00"
+   "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+   "url": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-04T05:22:45+00:00"
   },
   {
-   "title": "Explorez l’impact en eau, électricité et C0₂ des 2 900 data centers actuels ou futurs en Europe",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/explorez-l-impact-en-eau-electricite-et-c0-des-2-900-data-centers-actuels-ou-futurs-en-europe_6817818_4355771.html",
+   "title": "Sur quelles sources d’énergie la France pourra-t-elle s’appuyer demain ? Les graphiques pour comprendre le débat",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/04/sur-quelles-sources-d-energie-la-france-pourra-t-elle-s-appuyer-demain-les-graphiques-pour-comprendre-le-debat_6818188_4355770.html",
    "source": "Le Monde",
    "lang": "fr",
-   "date": "2026-12-03T06:12:57+00:00"
+   "date": "2026-12-04T05:00:42+00:00"
   },
   {
-   "title": "Comment les futurs data centers en France risquent d’accaparer l’eau et l’électricité",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/03/comment-les-futurs-data-centers-en-france-risquent-d-accaparer-l-eau-et-l-electricite_6817826_4355771.html",
+   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
+   "url": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "date": "2026-12-03T17:49:22+00:00"
+  },
+  {
+   "title": "Natural gas generation set summer record as renewables gained market share",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+   "source": "EIA",
+   "lang": "en",
+   "date": "2026-12-03T14:00:00+00:00"
+  },
+  {
+   "title": "Électrifier avec trois convictions",
+   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/electrifier-avec-trois-convictions",
+   "source": "Connaissance des Énergies",
+   "lang": "fr",
+   "date": "2026-12-03T00:00:00+00:00"
+  },
+  {
+   "title": "L’électrification rapide et massive est « la bonne trajectoire » pour décarboner la France, selon RTE",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/02/pour-rte-l-electrification-rapide-et-massive-est-la-bonne-trajectoire-pour-decarboner-la-france_6817589_3244.html",
    "source": "Le Monde",
    "lang": "fr",
-   "date": "2026-12-03T06:11:56+00:00"
+   "date": "2026-12-02T17:16:17+00:00"
+  },
+  {
+   "title": "Sécurité énergétique : la Commission veut réviser la stratégie européenne et alerte sur les « attaques physiques » et les « cybermenaces » contre les infrastructures",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/02/nous-devons-mieux-proteger-nos-infrastructures-contre-les-attaques-physiques-mais-aussi-contre-les-cybermenaces-alerte-le-commissaire-europeen-a-l-energie-dan-jorgensen_6817562_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-02T14:30:10+00:00"
   },
   {
    "title": "Nevada relies on neighboring states for its transport fuels",
@@ -70,20 +98,6 @@
    "source": "Connaissance des Énergies",
    "lang": "fr",
    "date": "2026-12-01T00:00:00+00:00"
-  },
-  {
-   "title": "California is a large and changing fuel market",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
-   "source": "EIA",
-   "lang": "en",
-   "date": "2026-11-30T14:00:00+00:00"
-  },
-  {
-   "title": "La décarbonation mondiale face au noyau dur des pays du Sud",
-   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/la-decarbonation-mondiale-face-au-noyau-dur-des-pays-du-sud",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-11-30T00:00:00+00:00"
   }
  ]
 }
