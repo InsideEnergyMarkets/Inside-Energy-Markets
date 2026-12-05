@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-04T17:18:11+00:00",
+ "updated_at": "2026-12-05T11:03:46+00:00",
  "stats": {
-  "total_30d": 36,
-  "attacks_30d": 25,
+  "total_30d": 37,
+  "attacks_30d": 27,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -12,7 +12,7 @@
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 6
+    "n": 8
    },
    {
     "place": "Golfe d'Aden",
@@ -23,10 +23,38 @@
  },
  "items": [
   {
+   "id": "UKMTO-2026-232",
+   "number": 232,
+   "date": "2026-12-05T09:48:00Z",
+   "type": "Attack",
+   "lat": 25.6,
+   "lon": 56.65,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "",
+   "vessel_type_en": "",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident 15NM east of Dibba, UAE. Military authorities have reported that a Tanker was struck by unknown projectile whilst at anchor."
+  },
+  {
+   "id": "UKMTO-2026-231",
+   "number": 231,
+   "date": "2026-12-05T08:24:00Z",
+   "type": "Attack",
+   "lat": 25.2167,
+   "lon": 56.6833,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 18NM east of Fujairah, United Arab Emirates. The CSO hasreported the Tanker was struck by an unknown projectile which caused a fire, but has since been extinguished."
+  },
+  {
    "id": "UKMTO-2026-230",
    "number": 230,
-   "date": "2026-12-04T12:50:00Z",
-   "type": "Suspicious Activity",
+   "date": "2026-12-04T11:00:00Z",
+   "type": "Attack",
    "lat": 25.15,
    "lon": 56.5167,
    "place": "Golfe d'Oman",
