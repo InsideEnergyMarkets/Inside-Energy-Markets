@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-06T22:01:00+00:00",
+ "updated_at": "2026-12-07T03:44:55+00:00",
  "items": [
+  {
+   "title": "Iran war live: US says F-16 downed near Hormuz hit by another US aircraft",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/7/iran-war-live-us-says-f-16-downed-near-hormuz-hit-by-another-us-aircraft?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-07T00:00:00+00:00"
+  },
   {
    "title": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »",
    "url": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
@@ -70,34 +77,6 @@
    "source": "EIA",
    "lang": "en",
    "date": "2026-12-02T14:00:00+00:00"
-  },
-  {
-   "title": "Électricité : RTE actualise ses trajectoires et appelle à « des inflexions rapides dans les toutes prochaines années »",
-   "url": "https://www.connaissancedesenergies.org/systeme-electrique-rte-actualise-ses-trajectoires-avec-un-changement-significatif-cote-production",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-12-02T00:00:00+00:00"
-  },
-  {
-   "title": "Commission mobilises first coalition of corporate buyers to invest over €120 million in 13 carbon removal projects across Europe",
-   "url": "https://climate.ec.europa.eu/news-other-reads/news/commission-mobilises-first-coalition-corporate-buyers-invest-over-eur120-million-13-carbon-removal-2026-12-02_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-01T23:00:00+00:00"
-  },
-  {
-   "title": "Commission welcomes political agreement to upgrade and modernise Europe's energy infrastructure",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2614",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-01T23:00:00+00:00"
-  },
-  {
-   "title": "Commission sets out EU path to develop fusion energy",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2599",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-01T23:00:00+00:00"
   }
  ]
 }

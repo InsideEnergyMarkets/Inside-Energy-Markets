@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-06T22:01:00+00:00",
+ "updated_at": "2026-12-07T03:44:55+00:00",
  "stats": {
-  "total_30d": 38,
+  "total_30d": 39,
   "attacks_30d": 27,
   "top_places": [
    {
@@ -12,7 +12,7 @@
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 10
+    "n": 11
    },
    {
     "place": "Golfe d'Aden",
@@ -25,6 +25,20 @@
   {
    "id": "UKMTO-2026-28082035",
    "number": 28082035,
+   "date": "2026-12-06T16:00:00Z",
+   "type": "Advisory",
+   "lat": 24.9833,
+   "lon": 56.9167,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "LPG tanker",
+   "summary": "UKMTO has received a report of a maritime security incident involving an LPG tanker and military forces. There are no reported casualties."
+  },
+  {
+   "id": "UKMTO-2026-235",
+   "number": 235,
    "date": "2026-12-06T16:00:00Z",
    "type": "Advisory",
    "lat": 24.9833,
