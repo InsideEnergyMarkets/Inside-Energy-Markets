@@ -1,16 +1,16 @@
 {
-  "period_start": "2026-11-29",
+  "period_start": "2026-11-30",
   "period_end": "2026-12-07",
   "brent": {
     "start_usd": 95.91,
-    "end_usd": 91.36,
-    "change_pct": -4.7
+    "end_usd": 92.98,
+    "change_pct": -3.1
   },
   "spot_price": {
-    "avg_eur_mwh": 254.31,
-    "min_eur_mwh": 203.79,
+    "avg_eur_mwh": 266.94,
+    "min_eur_mwh": 241.39,
     "max_eur_mwh": 317.44,
-    "days_count": 5
+    "days_count": 4
   },
   "mix": {
     "nuclear_avg_share": 69.5,
