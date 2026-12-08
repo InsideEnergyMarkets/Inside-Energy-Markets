@@ -1,19 +1,33 @@
 {
- "updated_at": "2026-12-07T16:01:32+00:00",
+ "updated_at": "2026-12-08T05:20:21+00:00",
  "items": [
+  {
+   "title": "Djibouti, grand gagnant de l’insécurité en mer Rouge",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/08/djibouti-grand-gagnant-de-l-insecurite-en-mer-rouge_6819393_3212.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-08T05:00:22+00:00"
+  },
+  {
+   "title": "Nucléaire : la Commission européenne entend valider l’aide de l’Etat français à EDF pour six réacteurs EPR2",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-08T00:10:30+00:00"
+  },
+  {
+   "title": "Labor urged to stop ‘fossil fuel handout’ and cap diesel rebate for big miners",
+   "url": "https://www.theguardian.com/business/2026/dec/08/actu-plea-cap-diesel-rebates-for-big-miners-mid-year-budget-myefo",
+   "source": "The Guardian",
+   "lang": "en",
+   "date": "2026-12-07T19:05:56+00:00"
+  },
   {
    "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
    "source": "EIA",
    "lang": "en",
    "date": "2026-12-07T14:00:00+00:00"
-  },
-  {
-   "title": "‘Fossil fuel handout’ diesel rebate for big miners should be capped in mid-year budget, unions and environment groups plead",
-   "url": "https://www.theguardian.com/business/2026/dec/08/actu-plea-cap-diesel-rebates-for-big-miners-mid-year-budget-myefo",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-07T13:01:24+00:00"
   },
   {
    "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -28,20 +42,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-07T10:00:13+00:00"
-  },
-  {
-   "title": "A Pithiviers, l’usine Orgapharm, fragilisée par la concurrence asiatique et par la hausse des coûts de l’énergie, condamnée à la fermeture",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/a-pithiviers-l-usine-orgapharm-fragilisee-par-la-concurrence-asiatique-et-par-la-hausse-des-couts-de-l-energie-condamnee-a-la-fermeture_6819086_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-07T08:30:03+00:00"
-  },
-  {
-   "title": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-06T15:00:09+00:00"
   },
   {
    "title": "Un pilote américain secouru après le crash d'un F-16 près du détroit d'Ormuz",
@@ -70,13 +70,6 @@
    "source": "EIA",
    "lang": "en",
    "date": "2026-12-03T14:00:00+00:00"
-  },
-  {
-   "title": "Électrifier avec trois convictions",
-   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/electrifier-avec-trois-convictions",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-12-03T00:00:00+00:00"
   }
  ]
 }
