@@ -1,19 +1,61 @@
 {
- "updated_at": "2026-12-08T05:20:21+00:00",
+ "updated_at": "2026-12-08T18:57:34+00:00",
  "items": [
   {
-   "title": "Djibouti, grand gagnant de l’insécurité en mer Rouge",
-   "url": "https://www.lemonde.fr/afrique/article/2026/12/08/djibouti-grand-gagnant-de-l-insecurite-en-mer-rouge_6819393_3212.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-08T05:00:22+00:00"
+   "title": "France’s Macron announces major nuclear energy expansion",
+   "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-08T16:08:45+00:00"
   },
   {
-   "title": "Nucléaire : la Commission européenne entend valider l’aide de l’Etat français à EDF pour six réacteurs EPR2",
+   "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+   "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-08T14:33:38+00:00"
+  },
+  {
+   "title": "Nucléaire : les sites choisis pour huit futurs chantiers d’EPR2 annoncés par Emmanuel Macron, coup d’accélérateur à la relance du secteur",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-les-sites-choisis-pour-huit-futurs-chantiers-d-epr2-annonces-par-emmanuel-macron-coup-d-accelerateur-a-la-relance-du-secteur_6819490_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-08T14:06:55+00:00"
+  },
+  {
+   "title": "Without any operating refineries, Arizona's fuel market depends on interstate deliveries",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+   "source": "EIA",
+   "lang": "en",
+   "date": "2026-12-08T14:00:00+00:00"
+  },
+  {
+   "title": "Nucléaire : Emmanuel Macron annonce huit réacteurs EPR2 supplémentaires et dévoile les sites retenus",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/08/nucleaire-emmanuel-macron-annonce-huit-reacteurs-epr2-supplementaires-et-devoile-les-sites-retenus_6819474_823448.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-08T12:10:30+00:00"
+  },
+  {
+   "title": "Emmanuel Macron veut faire du nucléaire l'un des grands héritages de sa présidence",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence",
+   "source": "France 24",
+   "lang": "fr",
+   "date": "2026-12-08T09:46:18+00:00"
+  },
+  {
+   "title": "L’UE ouvre la voie au financement des six futurs réacteurs nucléaires d’EDF au moment où Emmanuel Macron donne le coup d’envoi du nouveau programme nucléaire français",
    "url": "https://www.lemonde.fr/economie/article/2026/12/08/nucleaire-la-commission-europeenne-entend-valider-l-aide-de-l-etat-francais-a-edf-pour-six-reacteurs-epr2_6819224_3234.html",
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-08T00:10:30+00:00"
+  },
+  {
+   "title": "La Chine « apporte à la décarbonation mondiale ce dont elle a le plus besoin »",
+   "url": "https://www.connaissancedesenergies.org/la-chine-apporte-a-la-decarbonation-mondiale-ce-dont-elle-a-le-plus-besoin",
+   "source": "Connaissance des Énergies",
+   "lang": "fr",
+   "date": "2026-12-08T00:00:00+00:00"
   },
   {
    "title": "Labor urged to stop ‘fossil fuel handout’ and cap diesel rebate for big miners",
@@ -37,13 +79,6 @@
    "date": "2026-12-07T10:49:32+00:00"
   },
   {
-   "title": "Au Royaume-Uni, les entreprises subissent la hausse des prix de l’énergie : « Pour économiser sur nos factures, nous faisons la semaine de quatre jours »",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/07/au-royaume-uni-les-entreprises-subissent-la-hausse-des-prix-de-l-energie-pour-economiser-sur-nos-factures-nous-faisons-la-semaine-de-quatre-jours_6819097_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-07T10:00:13+00:00"
-  },
-  {
    "title": "Un pilote américain secouru après le crash d'un F-16 près du détroit d'Ormuz",
    "url": "https://www.france24.com/fr/moyen-orient/20261205-en-direct-trump-annonce-sauvetage-pilote-am%C3%A9ricain-apres-le-crash-d-un-f16-iran-d%C3%A9troit-d-ormuz",
    "source": "France 24",
@@ -63,13 +98,6 @@
    "source": "Connaissance des Énergies",
    "lang": "fr",
    "date": "2026-12-04T00:00:00+00:00"
-  },
-  {
-   "title": "Natural gas generation set summer record as renewables gained market share",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "source": "EIA",
-   "lang": "en",
-   "date": "2026-12-03T14:00:00+00:00"
   }
  ]
 }
