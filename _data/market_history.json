@@ -1,24 +1,5 @@
 [
   {
-    "date": "2026-10-09",
-    "spot_eur_mwh": 75.56,
-    "spot_source": "RTE",
-    "brent_usd": 104.54,
-    "brent_source": "OilPriceAPI",
-    "henry_hub_usd_mmbtu": 3.19,
-    "henry_hub_source": "OilPriceAPI",
-    "mix_shares": {
-      "nucleaire": 66.3,
-      "eolien": 24.8,
-      "hydraulique": 6.0,
-      "bioenergies": 1.8,
-      "gaz": 1.0
-    },
-    "henry_hub_eur_mwh": 9.71,
-    "peg_eur_mwh": 76.99,
-    "peg_source": "NaTran"
-  },
-  {
     "date": "2026-10-10",
     "spot_eur_mwh": 51.26,
     "spot_source": "RTE",
@@ -1060,7 +1041,7 @@
     "brent_source": "OilPriceAPI",
     "henry_hub_usd_mmbtu": 3.6,
     "henry_hub_source": "OilPriceAPI",
-    "peg_eur_mwh": 79.91,
+    "peg_eur_mwh": 79.82,
     "peg_source": "NaTran",
     "spot_eur_mwh": 280.25,
     "spot_source": "RTE",
@@ -1070,6 +1051,26 @@
       "hydraulique": 7.9,
       "eolien": 4.6,
       "bioenergies": 1.5
+    },
+    "henry_hub_eur_mwh": 11.33
+  },
+  {
+    "date": "2026-12-09",
+    "brent_usd": 90.67,
+    "brent_source": "OilPriceAPI",
+    "henry_hub_usd_mmbtu": 3.6,
+    "henry_hub_source": "OilPriceAPI",
+    "peg_eur_mwh": 76.89,
+    "peg_source": "NaTran",
+    "spot_eur_mwh": 214.24,
+    "spot_source": "RTE",
+    "mix_shares": {
+      "nucleaire": 66.1,
+      "eolien": 11.1,
+      "hydraulique": 10.9,
+      "gaz": 8.4,
+      "solaire": 2.3,
+      "bioenergies": 1.3
     },
     "henry_hub_eur_mwh": 11.33
   }
