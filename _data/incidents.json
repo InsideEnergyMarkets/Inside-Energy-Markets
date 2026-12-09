@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-07T03:44:55+00:00",
+ "updated_at": "2026-12-09T04:58:45+00:00",
  "stats": {
   "total_30d": 39,
-  "attacks_30d": 27,
+  "attacks_30d": 28,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -12,16 +12,58 @@
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 11
+    "n": 10
    },
    {
     "place": "Golfe d'Aden",
     "place_en": "Gulf of Aden",
-    "n": 3
+    "n": 4
    }
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-238",
+   "number": 238,
+   "date": "2026-12-08T08:49:00Z",
+   "type": "Attack",
+   "lat": 14.7833,
+   "lon": 53.6167,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 103NM southeast of Nishtun, Yemen. The Master of a cargo vessel reports they were approached by one small craft, red in colour with 6 POB."
+  },
+  {
+   "id": "UKMTO-2026-237",
+   "number": 237,
+   "date": "2026-12-07T20:06:00Z",
+   "type": "Attack",
+   "lat": 26.35,
+   "lon": 56.3167,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 9NM northeast of Khasab, Oman. An LNG Tanker has been struck by an unknown projectile while transiting the Strait of Hormuz outbound."
+  },
+  {
+   "id": "UKMTO-2026-236",
+   "number": 236,
+   "date": "2026-12-07T15:32:00Z",
+   "type": "Attack",
+   "lat": 26.3919,
+   "lon": 56.2389,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident within the Strait of Hormuz. The Company Security Officer for a Tanker reports being struck by an unknown projectile."
+  },
   {
    "id": "UKMTO-2026-28082035",
    "number": 28082035,
