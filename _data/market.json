@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10T02:10:25.047686Z",
+  "updated_at": "2026-12-10T21:49:47.146425Z",
   "brent": {
-    "price_usd": 89.39,
+    "price_usd": 89.62,
     "date": "2026-12-10",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -9,10 +9,10 @@
     "date_label_en": "Price on Thu 10/12",
     "prev_value": 90.67,
     "prev_date": "2026-12-09",
-    "change_pct": -1.4
+    "change_pct": -1.2
   },
   "wti": {
-    "price_usd": 81.58,
+    "price_usd": 81.41,
     "date": "2026-12-10",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -20,40 +20,40 @@
     "date_label_en": "Price on Thu 10/12"
   },
   "henry_hub": {
-    "price_usd_mmbtu": 3.69,
+    "price_usd_mmbtu": 4.03,
     "date": "2026-12-10",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
     "date_label": "Cours du jeu. 10/12",
     "date_label_en": "Price on Thu 10/12",
-    "price_eur_mwh": 11.57,
-    "usd_per_eur": 1.088,
+    "price_eur_mwh": 12.67,
+    "usd_per_eur": 1.0855,
     "prev_value": 11.29,
     "prev_date": "2026-12-09",
-    "change_pct": 2.5
+    "change_pct": 12.2
   },
   "peg": {
-    "price_eur_mwh": 75.45,
-    "date": "2026-12-09",
+    "price_eur_mwh": 76.23,
+    "date": "2026-12-10",
     "unit": "EUR/MWh",
     "source": "NaTran",
-    "date_label": "Moyenne du mer. 09/12",
-    "date_label_en": "Average on Wed 09/12",
-    "prev_value": 79.82,
-    "prev_date": "2026-12-08",
-    "change_pct": -5.5
+    "date_label": "Moyenne du jeu. 10/12",
+    "date_label_en": "Average on Thu 10/12",
+    "prev_value": 75.45,
+    "prev_date": "2026-12-09",
+    "change_pct": 1.0
   },
   "mix_france": {
-    "date_heure": "2026-12-10T01:45:00+00:00",
+    "date_heure": "2026-12-10T21:30:00+00:00",
     "shares": {
-      "nucleaire": 78.0,
-      "eolien": 12.7,
-      "hydraulique": 4.3,
-      "gaz": 3.4,
-      "bioenergies": 1.6
+      "nucleaire": 67.7,
+      "eolien": 22.3,
+      "hydraulique": 4.9,
+      "gaz": 3.7,
+      "bioenergies": 1.4
     },
     "top_source": "nucleaire",
-    "top_share": 78.0,
+    "top_share": 67.7,
     "co2_intensity": 23
   },
   "spot_price_france": {
