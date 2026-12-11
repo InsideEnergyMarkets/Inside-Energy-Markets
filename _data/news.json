@@ -1,6 +1,34 @@
 {
- "updated_at": "2026-12-10T10:42:06+00:00",
+ "updated_at": "2026-12-11T06:04:30+00:00",
  "items": [
+  {
+   "title": "US, South Korea agree to resume nuclear submarine and fuel talks",
+   "url": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-11T02:04:58+00:00"
+  },
+  {
+   "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
+   "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
+   "source": "The Guardian",
+   "lang": "en",
+   "date": "2026-12-10T18:59:41+00:00"
+  },
+  {
+   "title": "Nucléaire : EDF donne son accord financier pour la construction des six premiers réacteurs EPR2",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/10/nucleaire-edf-donne-son-accord-financier-pour-la-construction-des-six-premiers-reacteurs-epr2_6820382_3244.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-10T18:48:57+00:00"
+  },
+  {
+   "title": "A Dieppe, EDF s’engage pour favoriser la construction de logements pour les futurs salariés des EPR2 de Penly",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/10/a-dieppe-edf-s-engage-pour-favoriser-la-construction-de-logements-pour-les-futurs-salaries-des-epr2-de-penly_6820369_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-10T17:33:24+00:00"
+  },
   {
    "title": "Gaz : le prix de référence augmentera de 3,9 % en janvier",
    "url": "https://www.lemonde.fr/planete/article/2026/12/10/gaz-le-prix-de-reference-augmentera-de-3-9-en-janvier_6820300_3244.html",
@@ -9,18 +37,18 @@
    "date": "2026-12-10T09:48:44+00:00"
   },
   {
-   "title": "Le médiateur national de l’énergie alerte sur « une transition à deux vitesses » au détriment des ménages les plus modestes",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/le-mediateur-national-de-l-energie-alerte-sur-une-transition-a-deux-vitesses-au-detriment-des-menages-les-plus-modestes_6820288_3234.html",
-   "source": "Le Monde",
+   "title": "Un « gain de trésorerie exceptionnel » de 1 000 milliards de dollars pour le secteur pétrogazier",
+   "url": "https://www.connaissancedesenergies.org/un-gain-de-tresorerie-exceptionnel-de-1000-milliards-de-dollars-pour-le-secteur-petrogazier",
+   "source": "Connaissance des Énergies",
    "lang": "fr",
-   "date": "2026-12-10T08:00:05+00:00"
+   "date": "2026-12-10T00:00:00+00:00"
   },
   {
-   "title": "En Italie, le secteur de l’acier à l’arrêt à cause du prix de l’électricité",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/10/en-italie-le-secteur-de-l-acier-a-l-arret-a-cause-du-prix-de-l-electricite_6820216_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-10T05:00:27+00:00"
+   "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment",
+   "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-09T23:00:00+00:00"
   },
   {
    "title": "In-state refineries supply most of the transportation fuels consumed in Alaska",
