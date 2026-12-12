@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-09T21:33:44+00:00",
+ "updated_at": "2026-12-12T15:00:11+00:00",
  "stats": {
-  "total_30d": 39,
-  "attacks_30d": 28,
+  "total_30d": 37,
+  "attacks_30d": 27,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 21
+    "n": 19
    },
    {
     "place": "Golfe d'Oman",
@@ -17,11 +17,39 @@
    {
     "place": "Golfe d'Aden",
     "place_en": "Gulf of Aden",
-    "n": 4
+    "n": 5
    }
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-240",
+   "number": 240,
+   "date": "2026-12-11T15:35:00Z",
+   "type": "Attack",
+   "lat": 26.3833,
+   "lon": 56.4,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident 15NM northeast of Khasab, Oman. A Tanker has been struck on the port side by an unknown projectile whilst transiting outbound in the Strait of Hormuz."
+  },
+  {
+   "id": "UKMTO-2026-239",
+   "number": 239,
+   "date": "2026-12-11T07:30:00Z",
+   "type": "Attack",
+   "lat": 11.9333,
+   "lon": 44.4833,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "Merchant",
+   "summary": "UKMTO has received a report from the CSO that a Tanker was approached by one small skiff with 5 persons onboard whilst transiting the Gulf of Aden 60NM south west of Aden. The small skiff fired several shots towards the Tanker and the Armed Security Team were deployed and returned fired resulting…"
+  },
   {
    "id": "UKMTO-2026-238",
    "number": 238,
