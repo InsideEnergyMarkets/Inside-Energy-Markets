@@ -1064,11 +1064,13 @@
     "spot_eur_mwh": 156.57,
     "spot_source": "RTE",
     "mix_shares": {
-      "nucleaire": 71.6,
-      "eolien": 18.0,
-      "hydraulique": 6.6,
-      "gaz": 2.2,
+      "nucleaire": 74.3,
+      "gaz": 8.5,
+      "hydraulique": 8.0,
+      "eolien": 7.7,
       "bioenergies": 1.5
-    }
+    },
+    "peg_eur_mwh": 70.1,
+    "peg_source": "NaTran"
   }
 ]
