@@ -1,6 +1,20 @@
 {
- "updated_at": "2026-12-12T15:00:11+00:00",
+ "updated_at": "2026-12-13T06:34:01+00:00",
  "items": [
+  {
+   "title": "En Seine-Maritime et dans l’Eure, deux maires mettent en place une aide au carburant : « J’ai déjà fait un plein avec, c’est toujours bon à prendre »",
+   "url": "https://www.lemonde.fr/politique/article/2026/12/13/en-seine-maritime-et-dans-l-eure-deux-maires-mettent-en-place-une-aide-au-carburant-j-ai-deja-fait-un-plein-avec-c-est-toujours-bon-a-prendre_6821336_823448.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-13T04:00:09+00:00"
+  },
+  {
+   "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
+   "url": "https://www.theguardian.com/technology/2026/dec/12/uk-nuclear-research-agency-cybersecurity-breach",
+   "source": "The Guardian",
+   "lang": "en",
+   "date": "2026-12-12T16:29:55+00:00"
+  },
   {
    "title": "En France, la difficile course aux petits réacteurs nucléaires",
    "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
@@ -14,13 +28,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-12T06:00:11+00:00"
-  },
-  {
-   "title": "L’Europe du Nord met un coup de frein sur les data centers",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-12T05:30:17+00:00"
   },
   {
    "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
@@ -72,13 +79,6 @@
    "date": "2026-12-09T14:00:00+00:00"
   },
   {
-   "title": "Reform UK plans to scrap renewable energy subsidies ‘could cause bills to rise by up to £400 a year’",
-   "url": "https://www.theguardian.com/environment/2026/dec/09/reform-uk-plans-to-scrap-renewable-energy-subsidies-could-cause-bills-to-rise-by-up-to-400-a-year",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-09T06:00:03+00:00"
-  },
-  {
    "title": "Commission publishes opinions on EU countries electricity risk-preparedness plans",
    "url": "https://energy.ec.europa.eu/news/commission-publishes-opinions-eu-countries-electricity-risk-preparedness-plans-2026-12-09_en",
    "source": "European Commission",
@@ -93,11 +93,11 @@
    "date": "2026-12-08T14:00:00+00:00"
   },
   {
-   "title": "La Chine « apporte à la décarbonation mondiale ce dont elle a le plus besoin »",
-   "url": "https://www.connaissancedesenergies.org/la-chine-apporte-a-la-decarbonation-mondiale-ce-dont-elle-a-le-plus-besoin",
-   "source": "Connaissance des Énergies",
+   "title": "Emmanuel Macron veut faire du nucléaire l'un des grands héritages de sa présidence",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261208-emmanuel-macron-veut-faire-du-nucl%C3%A9aire-l-un-des-grands-h%C3%A9ritages-de-sa-pr%C3%A9sidence",
+   "source": "France 24",
    "lang": "fr",
-   "date": "2026-12-08T00:00:00+00:00"
+   "date": "2026-12-08T09:46:18+00:00"
   }
  ]
 }
