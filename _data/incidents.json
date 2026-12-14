@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-12T15:00:11+00:00",
+ "updated_at": "2026-12-14T14:45:27+00:00",
  "stats": {
-  "total_30d": 37,
-  "attacks_30d": 27,
+  "total_30d": 38,
+  "attacks_30d": 28,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 19
+    "n": 20
    },
    {
     "place": "Golfe d'Oman",
@@ -22,6 +22,34 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-242",
+   "number": 242,
+   "date": "2026-12-14T10:32:00Z",
+   "type": "Attack",
+   "lat": 26.5667,
+   "lon": 56.5,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident in the Strait of Hormuz. A verified source has reported a Tanker was involved in a maritime security incident whilst transiting the Strait of Hormuz inbound."
+  },
+  {
+   "id": "UKMTO-2026-241",
+   "number": 241,
+   "date": "2026-12-14T00:05:00Z",
+   "type": "Attack",
+   "lat": 26.25,
+   "lon": 56.55,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 11NM northeast of Limah, Oman. A tanker on an outbound transit of the Strait of Hormuz was struck on the starboard side by an unknown projectile causing a fire onboard."
+  },
   {
    "id": "UKMTO-2026-240",
    "number": 240,
