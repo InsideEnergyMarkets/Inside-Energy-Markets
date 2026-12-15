@@ -1,12 +1,33 @@
 {
- "updated_at": "2026-12-14T14:45:27+00:00",
+ "updated_at": "2026-12-15T12:57:10+00:00",
  "items": [
   {
-   "title": "Le Royaume-Uni accuse la Russie d’une cyberattaque inédite contre son secteur énergétique, menée en juin",
-   "url": "https://www.lemonde.fr/international/article/2026/12/14/le-royaume-uni-accuse-la-russie-d-une-cyberattaque-inedite-contre-son-secteur-energetique-menee-en-juin_6821554_3210.html",
-   "source": "Le Monde",
+   "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
+   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-15T08:34:38+00:00"
+  },
+  {
+   "title": "Hélium, une ressource stratégique que l’Europe cherche sous ses pieds",
+   "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/helium-une-ressource-strategique-que-leurope-cherche-sous-ses-pieds",
+   "source": "Connaissance des Énergies",
    "lang": "fr",
-   "date": "2026-12-14T10:45:56+00:00"
+   "date": "2026-12-15T00:00:00+00:00"
+  },
+  {
+   "title": "European Investment Bank provides €200 million to finance EAM’s electricity grid expansion",
+   "url": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-14T23:00:00+00:00"
+  },
+  {
+   "title": "Lithuanian capital Vilnius to upgrade and green district heating with EIB financing of up to €50 million",
+   "url": "https://www.eib.org/en/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-14T23:00:00+00:00"
   },
   {
    "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
@@ -28,6 +49,13 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-12T06:00:11+00:00"
+  },
+  {
+   "title": "L’Europe du Nord met un coup de frein sur les data centers",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-12T05:30:17+00:00"
   },
   {
    "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
@@ -56,20 +84,6 @@
    "source": "The Guardian",
    "lang": "en",
    "date": "2026-12-10T18:59:41+00:00"
-  },
-  {
-   "title": "Un « gain de trésorerie exceptionnel » de 1 000 milliards de dollars pour le secteur pétrogazier",
-   "url": "https://www.connaissancedesenergies.org/un-gain-de-tresorerie-exceptionnel-de-1000-milliards-de-dollars-pour-le-secteur-petrogazier",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-12-10T00:00:00+00:00"
-  },
-  {
-   "title": "The North Seas Energy Cooperation advance on regional offshore wind deployment",
-   "url": "https://energy.ec.europa.eu/news/north-seas-energy-cooperation-advance-regional-offshore-wind-deployment-2026-12-10_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-09T23:00:00+00:00"
   }
  ]
 }
