@@ -1,33 +1,54 @@
 {
- "updated_at": "2026-12-16T07:06:56+00:00",
+ "updated_at": "2026-12-16T19:04:52+00:00",
  "items": [
+  {
+   "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/16/ce-que-cache-l-amendement-ferrari-sur-les-emissions-de-co-des-voitures_6822247_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-16T17:19:11+00:00"
+  },
+  {
+   "title": "Nucléaire : EDF investit, par le biais de sa filiale Framatome, 1 milliard d’euros dans une nouvelle forge au Creusot",
+   "url": "https://www.lemonde.fr/planete/article/2026/12/16/nucleaire-edf-investit-par-le-biais-de-sa-filiale-framatome-1-milliard-d-euros-dans-une-nouvelle-forge-au-creusot_6822159_3244.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-16T07:56:49+00:00"
+  },
+  {
+   "title": "Le solaire va battre de nouveaux records dans l’Union européenne en 2026",
+   "url": "https://www.connaissancedesenergies.org/solaire-nouveaux-records-dans-lunion-europeenne-en-2026",
+   "source": "Connaissance des Énergies",
+   "lang": "fr",
+   "date": "2026-12-16T00:00:00+00:00"
+  },
+  {
+   "title": "Commission publishes new study on cybersecurity of the gas, oil and hydrogen sectors",
+   "url": "https://energy.ec.europa.eu/news/commission-publishes-new-study-cybersecurity-gas-oil-and-hydrogen-sectors-2026-12-16_en",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-15T23:00:00+00:00"
+  },
+  {
+   "title": "December infringements package: key decisions on energy",
+   "url": "https://energy.ec.europa.eu/news/december-infringements-package-key-decisions-energy-2026-12-16_en",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-15T23:00:00+00:00"
+  },
+  {
+   "title": "In focus: Save energy and money with the EU tyres label",
+   "url": "https://energy.ec.europa.eu/news/focus-save-energy-and-money-eu-tyres-label-2026-12-16_en",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-15T23:00:00+00:00"
+  },
   {
    "title": "Hélium, une ressource stratégique que l’Europe cherche sous ses pieds",
    "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/helium-une-ressource-strategique-que-leurope-cherche-sous-ses-pieds",
    "source": "Connaissance des Énergies",
    "lang": "fr",
    "date": "2026-12-15T00:00:00+00:00"
-  },
-  {
-   "title": "Gas Coordination Group confirms preparedness for winter",
-   "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-14T23:00:00+00:00"
-  },
-  {
-   "title": "Launch of consultation on the list of candidate PCIs and PMIs",
-   "url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-14T23:00:00+00:00"
-  },
-  {
-   "title": "Lithuanian capital Vilnius to upgrade and green district heating with EIB financing of up to €50 million",
-   "url": "https://www.eib.org/en/press/all/2026-505-lithuanian-capital-vilnius-to-upgrade-and-green-district-heating-with-eib-financing-of-up-to-eur50-million",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-14T23:00:00+00:00"
   },
   {
    "title": "UK’s nuclear agency forced to suspend operations after cybersecurity breach",
@@ -42,20 +63,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-12T13:00:20+00:00"
-  },
-  {
-   "title": "Vétuste et surchargé, le réseau électrique britannique peine à alimenter les centres de données",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/vetuste-et-surcharge-le-reseau-electrique-britannique-peine-a-alimenter-les-centres-de-donnees_6821127_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-12T06:00:11+00:00"
-  },
-  {
-   "title": "L’Europe du Nord met un coup de frein sur les data centers",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/l-europe-du-nord-met-un-coup-de-frein-sur-les-data-centers_6821125_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-12T05:30:17+00:00"
   }
  ]
 }
