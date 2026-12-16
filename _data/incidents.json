@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-15T12:57:10+00:00",
+ "updated_at": "2026-12-16T07:06:56+00:00",
  "stats": {
-  "total_30d": 42,
+  "total_30d": 41,
   "attacks_30d": 31,
   "top_places": [
    {
@@ -23,6 +23,20 @@
  },
  "items": [
   {
+   "id": "UKMTO-2026-246",
+   "number": 246,
+   "date": "2026-12-15T16:06:00Z",
+   "type": "Illegal Boarding",
+   "lat": 14.3333,
+   "lon": 52.75,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "",
+   "vessel_type_en": "",
+   "vessel_name": "",
+   "summary": "Update 002 UKMTO can confirm that the Master and crew have regained control of the vessel and there are no longer any unauthorised persons onboard, however considerable damage has been caused to the bridge of the vessel. Authorities continue to investigate. Vessels in the Gulf of Aden are advised…"
+  },
+  {
    "id": "UKMTO-2026-247",
    "number": 247,
    "date": "2026-12-15T12:16:00Z",
@@ -35,20 +49,6 @@
    "vessel_type_en": "",
    "vessel_name": "",
    "summary": "UKMTO has received a time-late report 17NM northeast of Khasab, Oman. An outbound bulk carrier was struck by an unknown projectile whilst completing an outbound transit."
-  },
-  {
-   "id": "UKMTO-2026-246",
-   "number": 246,
-   "date": "2026-12-15T09:44:00Z",
-   "type": "Suspicious Activity",
-   "lat": 14.3333,
-   "lon": 52.75,
-   "place": "Golfe d'Aden",
-   "place_en": "Gulf of Aden",
-   "vessel_type": "",
-   "vessel_type_en": "",
-   "vessel_name": "",
-   "summary": "UKMTO has received a report of an incident 98NM south of Nishtun, Yemen. A bulk carrier transiting westbound in the IRTC was approached by an unknown small craft."
   },
   {
    "id": "UKMTO-2026-245",

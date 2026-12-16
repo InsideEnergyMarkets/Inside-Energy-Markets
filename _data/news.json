@@ -1,13 +1,6 @@
 {
- "updated_at": "2026-12-15T12:57:10+00:00",
+ "updated_at": "2026-12-16T07:06:56+00:00",
  "items": [
-  {
-   "title": "Qatar LNG carrier hit by ‘unidentified object’ in Strait of Hormuz",
-   "url": "https://www.aljazeera.com/news/2026/12/15/qatar-lng-gas-carrier-hit-by-unidentified-object-in-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-15T08:34:38+00:00"
-  },
   {
    "title": "Hélium, une ressource stratégique que l’Europe cherche sous ses pieds",
    "url": "https://www.connaissancedesenergies.org/tribune-actualite-energies/helium-une-ressource-strategique-que-leurope-cherche-sous-ses-pieds",
@@ -16,8 +9,15 @@
    "date": "2026-12-15T00:00:00+00:00"
   },
   {
-   "title": "European Investment Bank provides €200 million to finance EAM’s electricity grid expansion",
-   "url": "https://www.eib.org/en/press/all/2026-504-european-investment-bank-provides-eur200-million-to-finance-eam-s-electricity-grid-expansion",
+   "title": "Gas Coordination Group confirms preparedness for winter",
+   "url": "https://energy.ec.europa.eu/news/gas-coordination-group-confirms-preparedness-winter-2026-12-15_en",
+   "source": "European Commission",
+   "lang": "en",
+   "date": "2026-12-14T23:00:00+00:00"
+  },
+  {
+   "title": "Launch of consultation on the list of candidate PCIs and PMIs",
+   "url": "https://energy.ec.europa.eu/news/launch-consultation-list-candidate-pcis-and-pmis-2026-12-15_en",
    "source": "European Commission",
    "lang": "en",
    "date": "2026-12-14T23:00:00+00:00"
@@ -56,34 +56,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-12T05:30:17+00:00"
-  },
-  {
-   "title": "Ireland has the most expensive household electricity in Europe. Experts blame datacentres",
-   "url": "https://www.theguardian.com/world/2026/dec/11/ireland-expensive-household-electricity-europe-datacentres",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-11T07:00:50+00:00"
-  },
-  {
-   "title": "Voitures électriques : deux caps franchis en France et dans l’UE",
-   "url": "https://www.connaissancedesenergies.org/voitures-electriques-deux-caps-franchis-en-france-et-dans-lue",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-12-11T00:00:00+00:00"
-  },
-  {
-   "title": "RENEWFM: 8 solar projects selected for €38.2 million in Finland and Bulgaria",
-   "url": "https://cinea.ec.europa.eu/news-events/news/renewfm-eight-solar-projects-selected-eur382-million-finland-and-bulgaria-2026-12-11_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-10T23:00:00+00:00"
-  },
-  {
-   "title": "France to spend €100bn on nuclear power as EDF gives projects green light",
-   "url": "https://www.theguardian.com/world/2026/dec/10/france-spend-100bn-nuclear-power-edf-gives-projects-green-light",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-10T18:59:41+00:00"
   }
  ]
 }
