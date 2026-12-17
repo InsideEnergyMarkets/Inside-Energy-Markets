@@ -1,12 +1,19 @@
 {
- "updated_at": "2026-12-17T01:33:11+00:00",
+ "updated_at": "2026-12-17T08:45:52+00:00",
  "items": [
   {
-   "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
-   "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-16T23:57:32+00:00"
+   "title": "En République démocratique du Congo, les abords dangereusement radioactifs des mines de cobalt",
+   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/17/en-republique-democratique-du-congo-les-abords-dangereusement-radioactifs-des-mines-de-cobalt_6822504_4355770.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-17T05:00:16+00:00"
+  },
+  {
+   "title": "Le président algérien relance la France sur l’indemnisation des victimes des essais nucléaires",
+   "url": "https://www.lemonde.fr/afrique/article/2026/12/17/le-president-algerien-relance-la-france-sur-l-indemnisation-des-victimes-des-essais-nucleaires_6822391_3212.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-17T01:52:10+00:00"
   },
   {
    "title": "Ce que cache « l’amendement Ferrari » sur les émissions de CO₂ des voitures",
@@ -14,13 +21,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-16T17:19:09+00:00"
-  },
-  {
-   "title": "Nucléaire : EDF investit, par le biais de sa filiale Framatome, 1 milliard d’euros dans une nouvelle forge au Creusot",
-   "url": "https://www.lemonde.fr/planete/article/2026/12/16/nucleaire-edf-investit-par-le-biais-de-sa-filiale-framatome-1-milliard-d-euros-dans-une-nouvelle-forge-au-creusot_6822159_3244.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-16T07:56:49+00:00"
   },
   {
    "title": "Le solaire va battre de nouveaux records dans l’Union européenne en 2026",
@@ -63,13 +63,6 @@
    "source": "The Guardian",
    "lang": "en",
    "date": "2026-12-12T16:29:55+00:00"
-  },
-  {
-   "title": "En France, la difficile course aux petits réacteurs nucléaires",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/12/en-france-la-difficile-course-aux-petits-reacteurs-nucleaires_6821166_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-12T13:00:20+00:00"
   }
  ]
 }
