@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-17T16:49:57+00:00",
+ "updated_at": "2026-12-17T22:23:18+00:00",
  "stats": {
   "total_30d": 45,
-  "attacks_30d": 35,
+  "attacks_30d": 36,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -22,6 +22,34 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-250",
+   "number": 250,
+   "date": "2026-12-17T20:06:00Z",
+   "type": "Attack",
+   "lat": 11.8,
+   "lon": 43.6667,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UPDATE 001: UKMTO has been informed the Tanker has not sunk. The vessel remains on fire and 4 crew members reported as missing."
+  },
+  {
+   "id": "UKMTO-2026-249",
+   "number": 249,
+   "date": "2026-12-17T16:54:00Z",
+   "type": "Attack",
+   "lat": 25.15,
+   "lon": 56.5667,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "",
+   "vessel_type_en": "",
+   "vessel_name": "",
+   "summary": "UKMTO has received multiple reports from verified sources of an incident within the Fujairah anchorage, United Arab Emirates. Vessels have reported debris from unknown projectiles falling onto their deck, causing minor damage."
+  },
   {
    "id": "UKMTO-2026-254",
    "number": 254,
@@ -77,34 +105,6 @@
    "vessel_type_en": "Tanker",
    "vessel_name": "",
    "summary": "UKMTO has received a time-late report of an incident near the port of Basra. A verified source has reported a Tanker was struck by unknown projectile."
-  },
-  {
-   "id": "UKMTO-2026-250",
-   "number": 250,
-   "date": "2026-12-16T17:13:00Z",
-   "type": "Attack",
-   "lat": 11.8,
-   "lon": 43.6667,
-   "place": "Golfe d'Aden",
-   "place_en": "Gulf of Aden",
-   "vessel_type": "Tanker",
-   "vessel_type_en": "Tanker",
-   "vessel_name": "",
-   "summary": "UKMTO has received a report from a verified source confirming an attack on a tanker 33NM northeast off the coast of Djibouti. The vessel reportedly sustained a strike from an unknown projectile causing major damage, resulting in multiple casualties and the tanker being sunk."
-  },
-  {
-   "id": "UKMTO-2026-249",
-   "number": 249,
-   "date": "2026-12-16T15:28:00Z",
-   "type": "Suspicious Activity",
-   "lat": 25.15,
-   "lon": 56.5667,
-   "place": "Golfe d'Oman",
-   "place_en": "Gulf of Oman",
-   "vessel_type": "",
-   "vessel_type_en": "",
-   "vessel_name": "",
-   "summary": "UKMTO has received multiple reports from verified sources of an incident within the Fujairah anchorage, United Arab Emirates. Vessels have reported debris from unknown projectiles falling onto their deck, causing minor damage."
   },
   {
    "id": "UKMTO-2026-248",
