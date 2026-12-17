@@ -1,27 +1,83 @@
 {
- "updated_at": "2026-12-16T07:06:56+00:00",
+ "updated_at": "2026-12-17T01:33:12+00:00",
  "stats": {
-  "total_30d": 41,
-  "attacks_30d": 31,
+  "total_30d": 43,
+  "attacks_30d": 32,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 24
+    "n": 22
    },
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 10
+    "n": 11
    },
    {
     "place": "Golfe d'Aden",
     "place_en": "Gulf of Aden",
-    "n": 6
+    "n": 7
    }
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-251",
+   "number": 251,
+   "date": "2026-12-16T19:47:00Z",
+   "type": "Attack",
+   "lat": 29.6167,
+   "lon": 48.7667,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident near the port of Basra. A verified source has reported a Tanker was struck by unknown projectile."
+  },
+  {
+   "id": "UKMTO-2026-250",
+   "number": 250,
+   "date": "2026-12-16T17:13:00Z",
+   "type": "Attack",
+   "lat": 11.8,
+   "lon": 43.6667,
+   "place": "Golfe d'Aden",
+   "place_en": "Gulf of Aden",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report from a verified source confirming an attack on a tanker 33NM northeast off the coast of Djibouti. The vessel reportedly sustained a strike from an unknown projectile causing major damage, resulting in multiple casualties and the tanker being sunk."
+  },
+  {
+   "id": "UKMTO-2026-249",
+   "number": 249,
+   "date": "2026-12-16T15:28:00Z",
+   "type": "Suspicious Activity",
+   "lat": 25.15,
+   "lon": 56.5667,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "",
+   "vessel_type_en": "",
+   "vessel_name": "",
+   "summary": "UKMTO has received multiple reports from verified sources of an incident within the Fujairah anchorage, United Arab Emirates. Vessels have reported debris from unknown projectiles falling onto their deck, causing minor damage."
+  },
+  {
+   "id": "UKMTO-2026-248",
+   "number": 248,
+   "date": "2026-12-16T05:55:00Z",
+   "type": "Attack",
+   "lat": 28.25,
+   "lon": 5.0389,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 96NM east of Ras Al Khafji, Saudi Arabia. The Company Security Officer for a Tanker has reported being struck by an unknown projectile on the port quarter which has started a fire in the engine room."
+  },
   {
    "id": "UKMTO-2026-246",
    "number": 246,
