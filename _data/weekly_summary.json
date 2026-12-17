@@ -3,8 +3,8 @@
   "period_end": "2026-12-17",
   "brent": {
     "start_usd": 89.62,
-    "end_usd": 87.99,
-    "change_pct": -1.8
+    "end_usd": 88.39,
+    "change_pct": -1.4
   },
   "spot_price": {
     "avg_eur_mwh": 175.22,
@@ -13,8 +13,8 @@
     "days_count": 7
   },
   "mix": {
-    "nuclear_avg_share": 69.9,
-    "renewables_avg_share": 23.6,
+    "nuclear_avg_share": 69.0,
+    "renewables_avg_share": 23.8,
     "days_count": 8
   }
 }
