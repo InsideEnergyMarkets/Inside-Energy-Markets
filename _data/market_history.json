@@ -1068,19 +1068,22 @@
   },
   {
     "date": "2026-12-18",
-    "brent_usd": 89.55,
+    "brent_usd": 88.96,
     "brent_source": "OilPriceAPI",
-    "henry_hub_usd_mmbtu": 3.62,
+    "henry_hub_usd_mmbtu": 3.58,
     "henry_hub_source": "OilPriceAPI",
     "spot_eur_mwh": 163.77,
     "spot_source": "RTE",
     "mix_shares": {
-      "nucleaire": 70.8,
-      "eolien": 17.8,
-      "hydraulique": 6.3,
-      "gaz": 3.6,
-      "bioenergies": 1.5
+      "nucleaire": 62.8,
+      "eolien": 12.7,
+      "gaz": 8.2,
+      "solaire": 7.7,
+      "hydraulique": 7.2,
+      "bioenergies": 1.4
     },
-    "henry_hub_eur_mwh": 11.53
+    "henry_hub_eur_mwh": 11.4,
+    "peg_eur_mwh": 68.1,
+    "peg_source": "NaTran"
   }
 ]
