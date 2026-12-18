@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-18T08:40:22+00:00",
+ "updated_at": "2026-12-18T20:45:39+00:00",
  "stats": {
-  "total_30d": 45,
-  "attacks_30d": 36,
+  "total_30d": 44,
+  "attacks_30d": 35,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 24
+    "n": 23
    },
    {
     "place": "Golfe d'Oman",
