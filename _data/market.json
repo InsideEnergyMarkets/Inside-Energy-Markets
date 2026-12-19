@@ -1,31 +1,31 @@
 {
-  "updated_at": "2026-12-18T21:30:37.149494Z",
+  "updated_at": "2026-12-19T03:34:43.308895Z",
   "brent": {
-    "price_usd": 90.47,
+    "price_usd": 90.6,
     "date": "2026-12-18",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
-    "date_label": "Cours du ven. 18/12",
-    "date_label_en": "Price on Fri 18/12",
+    "date_label": "Clôture du ven. 18/12 (bourse fermée le week-end)",
+    "date_label_en": "Close on Fri 18/12 (market closed at weekends)",
     "prev_value": 89.45,
     "prev_date": "2026-12-17",
-    "change_pct": 1.1
+    "change_pct": 1.3
   },
   "wti": {
     "price_usd": 81.59,
     "date": "2026-12-18",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
-    "date_label": "Cours du ven. 18/12",
-    "date_label_en": "Price on Fri 18/12"
+    "date_label": "Clôture du ven. 18/12 (bourse fermée le week-end)",
+    "date_label_en": "Close on Fri 18/12 (market closed at weekends)"
   },
   "henry_hub": {
     "price_usd_mmbtu": 3.58,
     "date": "2026-12-18",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
-    "date_label": "Cours du ven. 18/12",
-    "date_label_en": "Price on Fri 18/12",
+    "date_label": "Clôture du ven. 18/12 (bourse fermée le week-end)",
+    "date_label_en": "Close on Fri 18/12 (market closed at weekends)",
     "price_eur_mwh": 11.41,
     "usd_per_eur": 1.0704,
     "prev_value": 11.56,
@@ -33,7 +33,7 @@
     "change_pct": -1.3
   },
   "peg": {
-    "price_eur_mwh": 68.94,
+    "price_eur_mwh": 68.95,
     "date": "2026-12-18",
     "unit": "EUR/MWh",
     "source": "NaTran",
@@ -44,34 +44,34 @@
     "change_pct": 1.6
   },
   "mix_france": {
-    "date_heure": "2026-12-18T21:15:00+00:00",
+    "date_heure": "2026-12-19T03:15:00+00:00",
     "shares": {
-      "nucleaire": 67.0,
-      "eolien": 19.7,
-      "hydraulique": 7.5,
-      "gaz": 4.3,
+      "nucleaire": 62.0,
+      "eolien": 28.7,
+      "hydraulique": 6.1,
+      "gaz": 1.7,
       "bioenergies": 1.5
     },
     "top_source": "nucleaire",
-    "top_share": 67.0,
-    "co2_intensity": 33
+    "top_share": 62.0,
+    "co2_intensity": 19
   },
   "spot_price_france": {
-    "price_eur_mwh": 163.77,
-    "date": "2026-12-18",
-    "date_label": "Moyenne du ven. 18/12",
-    "date_label_en": "Average for Fri 18/12",
+    "price_eur_mwh": 58.32,
+    "date": "2026-12-19",
+    "date_label": "Moyenne du sam. 19/12",
+    "date_label_en": "Average for Sat 19/12",
     "unit": "EUR/MWh, moyenne journalière",
     "source": "RTE",
-    "prev_value": 175.7,
-    "prev_date": "2026-12-17",
-    "change_pct": -6.8
+    "prev_value": 163.77,
+    "prev_date": "2026-12-18",
+    "change_pct": -64.4
   },
   "chokepoints": {
     "hormuz": {
       "portname": "Strait of Hormuz",
       "date": "2026-12-13",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-09",
       "days_averaged": 5,
       "n_tanker": 1.4,
@@ -89,7 +89,7 @@
     "bab_el_mandeb": {
       "portname": "Bab el-Mandeb Strait",
       "date": "2026-12-13",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-09",
       "days_averaged": 5,
       "n_tanker": 6.4,
@@ -107,7 +107,7 @@
     "malacca": {
       "portname": "Malacca Strait",
       "date": "2026-12-13",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-09",
       "days_averaged": 5,
       "n_tanker": 79.8,
