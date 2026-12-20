@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-20T12:46:08+00:00",
+ "updated_at": "2026-12-20T23:46:53+00:00",
  "stats": {
-  "total_30d": 42,
-  "attacks_30d": 34,
+  "total_30d": 43,
+  "attacks_30d": 35,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -22,6 +22,34 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-256",
+   "number": 256,
+   "date": "2026-12-20T21:45:00Z",
+   "type": "Attack",
+   "lat": 26.4625,
+   "lon": 56.3828,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident within the Strait of Hormuz. The Master of a bulk carrier reports being struck by an unknown projectile on the starboard quarter, which has started a fire."
+  },
+  {
+   "id": "UKMTO-2026-255",
+   "number": 255,
+   "date": "2026-12-20T11:50:00Z",
+   "type": "Attack",
+   "lat": 29.6,
+   "lon": 48.75,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 22.5NM south of Al Faw, Iraq."
+  },
   {
    "id": "UKMTO-2026-250",
    "number": 250,
