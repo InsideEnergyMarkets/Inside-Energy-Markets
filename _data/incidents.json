@@ -1,7 +1,7 @@
 {
- "updated_at": "2026-12-20T05:30:53+00:00",
+ "updated_at": "2026-12-20T12:46:08+00:00",
  "stats": {
-  "total_30d": 43,
+  "total_30d": 42,
   "attacks_30d": 34,
   "top_places": [
    {
@@ -17,7 +17,7 @@
    {
     "place": "Golfe d'Aden",
     "place_en": "Gulf of Aden",
-    "n": 6
+    "n": 5
    }
   ]
  },
