@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-21T15:59:11+00:00",
+ "updated_at": "2026-12-21T23:12:11+00:00",
  "items": [
+  {
+   "title": "Hormuz ship attacks reach new weekly record",
+   "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC",
+   "lang": "en",
+   "date": "2026-12-21T14:02:10+00:00"
+  },
   {
    "title": "EU natural gas storage levels are the lowest since 2012",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
@@ -9,25 +16,11 @@
    "date": "2026-12-21T14:00:00+00:00"
   },
   {
-   "title": "North Korea’s growing nuclear and missile arsenal, visualised",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-koreas-growing-nuclear-and-missile-arsenal-visualised?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-21T12:12:28+00:00"
-  },
-  {
    "title": "« La décision annoncée par Macron de développer le nouveau nucléaire s’est faite sans aucune concertation »",
    "url": "https://www.lemonde.fr/idees/article/2026/12/21/la-decision-annoncee-par-macron-de-developper-le-nouveau-nucleaire-s-est-faite-sans-aucune-concertation_6824074_3232.html",
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-21T11:30:01+00:00"
-  },
-  {
-   "title": "Two more ships attacked in Hormuz as Iran remains defiant",
-   "url": "https://www.aljazeera.com/news/2026/12/21/two-more-ships-attacked-in-hormuz-as-iran-remains-defiant?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-21T08:37:50+00:00"
   },
   {
    "title": "Le raffinage de pétrole, une industrie en sursis en France",
@@ -98,20 +91,6 @@
    "source": "Connaissance des Énergies",
    "lang": "fr",
    "date": "2026-12-17T00:00:00+00:00"
-  },
-  {
-   "title": "Modernisation Fund disburses €2.7 billion to 10 EU Member States for clean energy investments",
-   "url": "https://ec.europa.eu/commission/presscorner/detail/en/jp_26_2862",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-16T23:00:00+00:00"
-  },
-  {
-   "title": "Sustainability certification for renewables: Commission launches call for feedback on revision of rules",
-   "url": "https://energy.ec.europa.eu/news/sustainability-certification-renewables-commission-launches-call-feedback-revision-rules-2026-12-17_en",
-   "source": "European Commission",
-   "lang": "en",
-   "date": "2026-12-16T23:00:00+00:00"
   }
  ]
 }
