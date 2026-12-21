@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-21T03:39:11.573131Z",
+  "updated_at": "2026-12-21T14:00:07.062076Z",
   "brent": {
-    "price_usd": 90.28,
+    "price_usd": 90.64,
     "date": "2026-12-21",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -9,10 +9,10 @@
     "date_label_en": "Price on Mon 21/12",
     "prev_value": 90.6,
     "prev_date": "2026-12-18",
-    "change_pct": -0.4
+    "change_pct": 0.0
   },
   "wti": {
-    "price_usd": 81.66,
+    "price_usd": 82.41,
     "date": "2026-12-21",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -20,41 +20,41 @@
     "date_label_en": "Price on Mon 21/12"
   },
   "henry_hub": {
-    "price_usd_mmbtu": 3.51,
+    "price_usd_mmbtu": 3.53,
     "date": "2026-12-21",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
     "date_label": "Cours du lun. 21/12",
     "date_label_en": "Price on Mon 21/12",
-    "price_eur_mwh": 11.19,
+    "price_eur_mwh": 11.25,
     "usd_per_eur": 1.0704,
     "prev_value": 11.41,
     "prev_date": "2026-12-18",
-    "change_pct": -1.9
+    "change_pct": -1.4
   },
   "peg": {
-    "price_eur_mwh": 69.86,
-    "date": "2026-12-20",
+    "price_eur_mwh": 66.17,
+    "date": "2026-12-21",
     "unit": "EUR/MWh",
     "source": "NaTran",
-    "date_label": "Moyenne du dim. 20/12",
-    "date_label_en": "Average on Sun 20/12",
-    "prev_value": 69.74,
-    "prev_date": "2026-12-19",
-    "change_pct": 0.2
+    "date_label": "Moyenne du lun. 21/12",
+    "date_label_en": "Average on Mon 21/12",
+    "prev_value": 69.86,
+    "prev_date": "2026-12-20",
+    "change_pct": -5.3
   },
   "mix_france": {
-    "date_heure": "2026-12-21T03:15:00+00:00",
+    "date_heure": "2026-11-21T18:45:00+00:00",
     "shares": {
-      "nucleaire": 74.3,
-      "eolien": 13.6,
-      "hydraulique": 8.0,
-      "gaz": 2.6,
-      "bioenergies": 1.6
+      "nucleaire": 67.5,
+      "hydraulique": 14.3,
+      "eolien": 10.5,
+      "gaz": 6.1,
+      "bioenergies": 1.5
     },
     "top_source": "nucleaire",
-    "top_share": 74.3,
-    "co2_intensity": 19
+    "top_share": 67.5,
+    "co2_intensity": 34
   },
   "spot_price_france": {
     "price_eur_mwh": 179.19,
