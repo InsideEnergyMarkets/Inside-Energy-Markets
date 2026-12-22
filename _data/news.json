@@ -1,12 +1,26 @@
 {
- "updated_at": "2026-12-22T06:57:23+00:00",
+ "updated_at": "2026-12-22T16:04:44+00:00",
  "items": [
   {
-   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
-   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "Chute des recettes pétrolières, pénuries de gaz : l'impasse budgétaire de l'Iran",
+   "url": "https://www.france24.com/fr/%C3%A9missions/info-%C3%A9co/20261222-chute-des-recettes-p%C3%A9troli%C3%A8res-p%C3%A9nuries-de-gaz-l-impasse-budg%C3%A9taire-de-l-iran",
+   "source": "France 24",
+   "lang": "fr",
+   "date": "2026-12-22T08:19:02+00:00"
+  },
+  {
+   "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-22T08:00:04+00:00"
+  },
+  {
+   "title": "Hydrogen delegated regulations: Commission launches call for feedback on revised rules",
+   "url": "https://energy.ec.europa.eu/news/hydrogen-delegated-regulations-commission-launches-call-feedback-revised-rules-2026-12-22_en",
+   "source": "European Commission",
    "lang": "en",
-   "date": "2026-12-21T23:43:42+00:00"
+   "date": "2026-12-21T23:00:00+00:00"
   },
   {
    "title": "Hormuz ship attacks reach new weekly record",
@@ -51,13 +65,6 @@
    "date": "2026-12-20T07:00:02+00:00"
   },
   {
-   "title": "D’où vient l’uranium dont a besoin la France pour faire tourner ses réacteurs nucléaires ? Les graphiques pour comprendre",
-   "url": "https://www.lemonde.fr/les-decodeurs/article/2026/12/19/d-ou-vient-l-uranium-dont-a-besoin-la-france-pour-faire-tourner-ses-reacteurs-nucleaires-les-graphiques-pour-comprendre_6823430_4355770.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-19T16:00:09+00:00"
-  },
-  {
    "title": "En Europe, la crainte d'une inflation persistante malgré la baisse des cours du pétrole",
    "url": "https://www.france24.com/fr/%C3%A9co-tech/20261218-en-europe-la-crainte-d-une-inflation-persistante-malgr%C3%A9-la-baisse-des-cours-du-p%C3%A9trole",
    "source": "France 24",
@@ -77,13 +84,6 @@
    "source": "Connaissance des Énergies",
    "lang": "fr",
    "date": "2026-12-18T00:00:00+00:00"
-  },
-  {
-   "title": "Global seaborne diesel exports recovered in October",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
-   "source": "EIA",
-   "lang": "en",
-   "date": "2026-12-17T14:00:00+00:00"
   }
  ]
 }
