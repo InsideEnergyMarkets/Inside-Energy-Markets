@@ -1,18 +1,18 @@
 {
- "updated_at": "2026-12-22T06:57:23+00:00",
+ "updated_at": "2026-12-22T21:38:11+00:00",
  "stats": {
-  "total_30d": 44,
-  "attacks_30d": 36,
+  "total_30d": 43,
+  "attacks_30d": 35,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 21
+    "n": 18
    },
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 12
+    "n": 13
    },
    {
     "place": "Nord du golfe Persique",
@@ -22,6 +22,48 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-263",
+   "number": 263,
+   "date": "2026-12-22T18:12:00Z",
+   "type": "Advisory",
+   "lat": 25.0931,
+   "lon": 57.1136,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of a maritime security incident involving a Bulk Carrier and military forces. There are no reported casualties."
+  },
+  {
+   "id": "UKMTO-2026-262",
+   "number": 262,
+   "date": "2026-12-22T06:31:00Z",
+   "type": "Attack",
+   "lat": 25.3167,
+   "lon": 56.5333,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "cargo",
+   "summary": "UKMTO has received a report of an incident 10NM east of Khor Fakkan, UAE. The Master of a cargo ship has reported being struck by an unknown projectile."
+  },
+  {
+   "id": "UKMTO-2026-261",
+   "number": 261,
+   "date": "2026-12-22T06:30:00Z",
+   "type": "Attack",
+   "lat": 25.2667,
+   "lon": 65.4833,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "tkr",
+   "summary": "UKMTO has received a report of an incident 7NM southeast of Khor Fakkan, UAE. The CSO of an LNG Tanker has reported that the vessel has been struck by an unknown projectile on the port side resulting in a fire which has since been extinguished."
+  },
   {
    "id": "UKMTO-2026-258",
    "number": 258,
@@ -77,6 +119,20 @@
    "vessel_type_en": "Cargo",
    "vessel_name": "",
    "summary": "UKMTO has received a report of an incident within the Strait of Hormuz. The Master of a bulk carrier reports being struck by an unknown projectile on the starboard quarter, which has started a fire."
+  },
+  {
+   "id": "UKMTO-2026-260",
+   "number": 260,
+   "date": "2026-12-20T20:45:00Z",
+   "type": "Attack",
+   "lat": 17.3,
+   "lon": 42.1333,
+   "place": "Sud de la mer Rouge",
+   "place_en": "Southern Red Sea",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "tkr",
+   "summary": "UKMTO has received a time-late report of an incident 35NM northwest of Jizan, Saudi Arabia. A Master of a tanker has reported being struck by an unknown projectile while alongside Jizan oil terminal."
   },
   {
    "id": "UKMTO-2026-255",
