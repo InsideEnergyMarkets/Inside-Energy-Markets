@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-21T23:12:11+00:00",
+ "updated_at": "2026-12-22T06:57:23+00:00",
  "stats": {
-  "total_30d": 43,
-  "attacks_30d": 35,
+  "total_30d": 44,
+  "attacks_30d": 36,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -15,8 +15,8 @@
     "n": 12
    },
    {
-    "place": "Golfe d'Aden",
-    "place_en": "Gulf of Aden",
+    "place": "Nord du golfe Persique",
+    "place_en": "Northern Arabian Gulf",
     "n": 5
    }
   ]
@@ -35,6 +35,20 @@
    "vessel_type_en": "Tanker",
    "vessel_name": "vsl",
    "summary": "UKMTO has received a report of an incident 8NM North of Sohar, Oman. A tanker has been struck by an unknown projectile."
+  },
+  {
+   "id": "UKMTO-2026-259",
+   "number": 259,
+   "date": "2026-12-21T09:45:00Z",
+   "type": "Attack",
+   "lat": 21.15,
+   "lon": 48.9333,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "tkr",
+   "summary": "UKMTO has received a time-late report of an incident 32NM southeast of Al Faw, Iraq. The Master of a Tanker has reported being struck on the starboard side by two unknown projectiles."
   },
   {
    "id": "UKMTO-2026-257",

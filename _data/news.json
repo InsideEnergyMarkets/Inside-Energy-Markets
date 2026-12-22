@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-21T23:12:11+00:00",
+ "updated_at": "2026-12-22T06:57:23+00:00",
  "items": [
+  {
+   "title": "North Korea adopts new measures to strengthen nuclear arsenal",
+   "url": "https://www.aljazeera.com/news/2026/12/21/north-korea-adopts-new-measures-to-strengthen-nuclear-arsenal?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-21T23:43:42+00:00"
+  },
   {
    "title": "Hormuz ship attacks reach new weekly record",
    "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
@@ -72,25 +79,11 @@
    "date": "2026-12-18T00:00:00+00:00"
   },
   {
-   "title": "Seven missing after fire breaks out on Saudi-linked tanker off Djibouti's coast",
-   "url": "https://www.bbc.co.uk/news/articles/c5n4eeg3eej3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "lang": "en",
-   "date": "2026-12-17T14:42:20+00:00"
-  },
-  {
    "title": "Global seaborne diesel exports recovered in October",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68624",
    "source": "EIA",
    "lang": "en",
    "date": "2026-12-17T14:00:00+00:00"
-  },
-  {
-   "title": "Le monde n’a jamais consommé autant de charbon qu’en 2026, selon l’AIE",
-   "url": "https://www.connaissancedesenergies.org/charbon-la-consommation-mondiale-atteint-un-nouveau-record-en-2026",
-   "source": "Connaissance des Énergies",
-   "lang": "fr",
-   "date": "2026-12-17T00:00:00+00:00"
   }
  ]
 }
