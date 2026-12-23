@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-22T21:38:11+00:00",
+ "updated_at": "2026-12-23T02:47:28+00:00",
  "stats": {
-  "total_30d": 43,
-  "attacks_30d": 35,
+  "total_30d": 44,
+  "attacks_30d": 36,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -17,7 +17,7 @@
    {
     "place": "Nord du golfe Persique",
     "place_en": "Northern Arabian Gulf",
-    "n": 5
+    "n": 6
    }
   ]
  },
@@ -35,6 +35,20 @@
    "vessel_type_en": "Cargo",
    "vessel_name": "",
    "summary": "UKMTO has received a report of a maritime security incident involving a Bulk Carrier and military forces. There are no reported casualties."
+  },
+  {
+   "id": "UKMTO-2026-264",
+   "number": 264,
+   "date": "2026-12-22T09:36:00Z",
+   "type": "Attack",
+   "lat": 29.5833,
+   "lon": 48.7333,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report that a tanker has been struck by an unknown projectile, on the starboard side, in the vicinity of Basrah Oil Terminal, Iraq. There have been no reported casualties."
   },
   {
    "id": "UKMTO-2026-262",
