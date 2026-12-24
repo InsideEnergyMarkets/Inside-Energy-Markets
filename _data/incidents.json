@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-24T00:40:09+00:00",
+ "updated_at": "2026-12-24T09:11:56+00:00",
  "stats": {
-  "total_30d": 46,
-  "attacks_30d": 38,
+  "total_30d": 48,
+  "attacks_30d": 40,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -12,7 +12,7 @@
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 13
+    "n": 15
    },
    {
     "place": "Nord du golfe Persique",
@@ -22,6 +22,34 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-268",
+   "number": 268,
+   "date": "2026-12-24T08:53:00Z",
+   "type": "Attack",
+   "lat": 24.9667,
+   "lon": 56.5333,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 22NM north of Sohar, Oman. Local authorities have reported a tanker has been struck by an unknown projectile whilst at anchor, resulting in multiple casualties."
+  },
+  {
+   "id": "UKMTO-2026-267",
+   "number": 267,
+   "date": "2026-12-24T08:00:00Z",
+   "type": "Attack",
+   "lat": 24.7667,
+   "lon": 56.5,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident in the vicinity of Shinas, Oman. The CSO has reported the tanker has been struck by an unknown projectile whilst at anchor."
+  },
   {
    "id": "UKMTO-2026-266",
    "number": 266,
