@@ -1,12 +1,26 @@
 {
- "updated_at": "2026-12-25T06:49:25+00:00",
+ "updated_at": "2026-12-25T15:55:19+00:00",
  "items": [
   {
-   "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
+   "title": "Détroit d’Ormuz : l’Iran dit avoir autorisé le passage de navires chinois, malgré le blocus américain",
+   "url": "https://www.lemonde.fr/international/article/2026/12/25/l-iran-dit-avoir-autorise-le-passage-de-navires-chinois-par-le-detroit-d-ormuz-malgre-le-blocus-americain_6825262_3210.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-25T12:58:10+00:00"
+  },
+  {
+   "title": "What’s behind Russian workers’ deaths at Bangladesh’s nuclear power plant?",
+   "url": "https://www.aljazeera.com/news/2026/12/25/whats-behind-russian-workers-deaths-at-bangladeshs-nuclear-power-plant?traffic_source=rss",
    "source": "Al Jazeera",
    "lang": "en",
-   "date": "2026-12-25T00:00:00+00:00"
+   "date": "2026-12-25T11:17:31+00:00"
+  },
+  {
+   "title": "Comment les tradeurs de pétrole ont transformé le blocus d’Ormuz en bonus record",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/25/comment-les-tradeurs-de-petrole-ont-transforme-le-blocus-d-ormuz-en-bonus-record_6825237_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-25T07:00:04+00:00"
   },
   {
    "title": "Eoliennes et panneaux solaires : un essor inégalement réparti sur le territoire",
@@ -14,13 +28,6 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-24T09:00:09+00:00"
-  },
-  {
-   "title": "« Trump, le début de la fin » (3/7) : les Etats-Unis, nouvel émirat du pétrole ?",
-   "url": "https://www.lemonde.fr/podcasts/article/2026/12/23/trump-le-debut-de-la-fin-3-7-les-etats-unis-nouvel-emirat-du-petrole_6824800_5463015.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-23T04:00:05+00:00"
   },
   {
    "title": "Énergie : retour sur l'année 2026 en quelques publications",
@@ -42,13 +49,6 @@
    "source": "France 24",
    "lang": "fr",
    "date": "2026-12-22T08:19:02+00:00"
-  },
-  {
-   "title": "En France, des data centers lorgnent le réseau gazier pour accélérer leur déploiement",
-   "url": "https://www.lemonde.fr/economie/article/2026/12/22/en-france-des-data-centers-lorgnent-le-reseau-gazier-pour-accelerer-leur-deploiement_6824476_3234.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-22T08:00:04+00:00"
   },
   {
    "title": "Hydrogen delegated regulations: Commission launches call for feedback on revised rules",
@@ -77,13 +77,6 @@
    "source": "European Commission",
    "lang": "en",
    "date": "2026-12-20T23:00:00+00:00"
-  },
-  {
-   "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
-   "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-20T07:00:02+00:00"
   }
  ]
 }
