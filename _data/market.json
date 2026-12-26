@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:23:44.768304Z",
+  "updated_at": "2026-12-26T04:13:53.639420Z",
   "brent": {
     "price_usd": 90.59,
     "date": "2026-12-24",
@@ -33,7 +33,7 @@
     "change_pct": -3.5
   },
   "peg": {
-    "price_eur_mwh": 59.04,
+    "price_eur_mwh": 58.6,
     "date": "2026-12-25",
     "unit": "EUR/MWh",
     "source": "NaTran",
@@ -41,37 +41,37 @@
     "date_label_en": "Average on Fri 25/12",
     "prev_value": 61.32,
     "prev_date": "2026-12-24",
-    "change_pct": -3.7
+    "change_pct": -4.4
   },
   "mix_france": {
-    "date_heure": "2026-12-25T22:00:00+00:00",
+    "date_heure": "2026-12-26T03:45:00+00:00",
     "shares": {
-      "nucleaire": 78.0,
-      "hydraulique": 13.4,
-      "eolien": 5.3,
+      "nucleaire": 82.5,
+      "eolien": 7.3,
+      "hydraulique": 6.6,
       "gaz": 1.8,
-      "bioenergies": 1.6
+      "bioenergies": 1.7
     },
     "top_source": "nucleaire",
-    "top_share": 78.0,
-    "co2_intensity": 16
+    "top_share": 82.5,
+    "co2_intensity": 17
   },
   "spot_price_france": {
-    "price_eur_mwh": 117.72,
-    "date": "2026-12-25",
-    "date_label": "Moyenne du ven. 25/12",
-    "date_label_en": "Average for Fri 25/12",
+    "price_eur_mwh": 80.79,
+    "date": "2026-12-26",
+    "date_label": "Moyenne du sam. 26/12",
+    "date_label_en": "Average for Sat 26/12",
     "unit": "EUR/MWh, moyenne journalière",
     "source": "RTE",
-    "prev_value": 89.6,
-    "prev_date": "2026-12-24",
-    "change_pct": 31.4
+    "prev_value": 117.72,
+    "prev_date": "2026-12-25",
+    "change_pct": -31.4
   },
   "chokepoints": {
     "hormuz": {
       "portname": "Strait of Hormuz",
       "date": "2026-12-20",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-16",
       "days_averaged": 5,
       "n_tanker": 0.6,
@@ -89,7 +89,7 @@
     "bab_el_mandeb": {
       "portname": "Bab el-Mandeb Strait",
       "date": "2026-12-20",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-16",
       "days_averaged": 5,
       "n_tanker": 7.6,
@@ -107,7 +107,7 @@
     "malacca": {
       "portname": "Malacca Strait",
       "date": "2026-12-20",
-      "age_days": 5,
+      "age_days": 6,
       "period_start": "2026-12-16",
       "days_averaged": 5,
       "n_tanker": 74.6,
