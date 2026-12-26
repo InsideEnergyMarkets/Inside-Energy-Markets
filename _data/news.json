@@ -1,6 +1,13 @@
 {
- "updated_at": "2026-12-26T11:13:15+00:00",
+ "updated_at": "2026-12-26T17:48:22+00:00",
  "items": [
+  {
+   "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+   "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss",
+   "source": "Al Jazeera",
+   "lang": "en",
+   "date": "2026-12-26T16:55:29+00:00"
+  },
   {
    "title": "Quand le coût de l’essence impose de changer de travail ou d’en refuser : « On ne peut pas faire des kilomètres et des kilomètres pour ne rien gagner »",
    "url": "https://www.lemonde.fr/economie/article/2026/12/26/quand-le-cout-de-l-essence-impose-de-changer-de-travail-ou-d-en-refuser-on-ne-peut-pas-faire-des-kilometres-et-des-kilometres-pour-ne-rien-gagner_6825466_3234.html",
@@ -49,20 +56,6 @@
    "source": "European Commission",
    "lang": "en",
    "date": "2026-12-21T23:00:00+00:00"
-  },
-  {
-   "title": "Hormuz ship attacks reach new weekly record",
-   "url": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC",
-   "lang": "en",
-   "date": "2026-12-21T14:02:10+00:00"
-  },
-  {
-   "title": "EU natural gas storage levels are the lowest since 2012",
-   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68645",
-   "source": "EIA",
-   "lang": "en",
-   "date": "2026-12-21T14:00:00+00:00"
   }
  ]
 }
