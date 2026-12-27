@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-27T17:03:53+00:00",
+ "updated_at": "2026-12-27T22:35:08+00:00",
  "stats": {
-  "total_30d": 49,
-  "attacks_30d": 43,
+  "total_30d": 50,
+  "attacks_30d": 44,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 19
+    "n": 20
    },
    {
     "place": "Golfe d'Oman",
@@ -22,6 +22,20 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-273",
+   "number": 273,
+   "date": "2026-12-27T21:22:00Z",
+   "type": "Attack",
+   "lat": 26.4167,
+   "lon": 56.4833,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 18NM northeast of Khasab, Oman. The Master has reported the tanker was struck by an unknown projectile whilst transiting the Strait of Hormuz inbound."
+  },
   {
    "id": "UKMTO-2026-272",
    "number": 272,
