@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T01:25:39.576344Z",
+  "updated_at": "2026-12-29T14:24:54.029991Z",
   "brent": {
-    "price_usd": 91.04,
+    "price_usd": 90.12,
     "date": "2026-12-29",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -9,10 +9,10 @@
     "date_label_en": "Price on Tue 29/12",
     "prev_value": 90.14,
     "prev_date": "2026-12-28",
-    "change_pct": 1.0
+    "change_pct": -0.0
   },
   "wti": {
-    "price_usd": 80.67,
+    "price_usd": 79.98,
     "date": "2026-12-29",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -20,41 +20,42 @@
     "date_label_en": "Price on Tue 29/12"
   },
   "henry_hub": {
-    "price_usd_mmbtu": 2.95,
-    "date": "2026-12-28",
+    "price_usd_mmbtu": 2.93,
+    "date": "2026-12-29",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
-    "date_label": "Dernier cours connu : lun. 28/12",
-    "date_label_en": "Last known price: Mon 28/12",
-    "price_eur_mwh": 9.43,
+    "date_label": "Cours du mar. 29/12",
+    "date_label_en": "Price on Tue 29/12",
+    "price_eur_mwh": 9.36,
     "usd_per_eur": 1.0677,
-    "prev_value": 10.98,
-    "prev_date": "2026-12-24",
-    "change_pct": -14.1
+    "prev_value": 9.43,
+    "prev_date": "2026-12-28",
+    "change_pct": -0.7
   },
   "peg": {
-    "price_eur_mwh": 63.01,
-    "date": "2026-12-28",
+    "price_eur_mwh": 62.89,
+    "date": "2026-12-29",
     "unit": "EUR/MWh",
     "source": "NaTran",
-    "date_label": "Moyenne du lun. 28/12",
-    "date_label_en": "Average on Mon 28/12",
-    "prev_value": 61.5,
-    "prev_date": "2026-12-27",
-    "change_pct": 2.5
+    "date_label": "Moyenne du mar. 29/12",
+    "date_label_en": "Average on Tue 29/12",
+    "prev_value": 63.01,
+    "prev_date": "2026-12-28",
+    "change_pct": -0.2
   },
   "mix_france": {
-    "date_heure": "2026-12-29T01:00:00+00:00",
+    "date_heure": "2026-12-29T14:00:00+00:00",
     "shares": {
-      "nucleaire": 78.8,
-      "eolien": 11.6,
-      "hydraulique": 5.8,
-      "gaz": 1.9,
-      "bioenergies": 1.8
+      "nucleaire": 68.1,
+      "eolien": 12.1,
+      "hydraulique": 9.5,
+      "solaire": 7.4,
+      "gaz": 1.6,
+      "bioenergies": 1.4
     },
     "top_source": "nucleaire",
-    "top_share": 78.8,
-    "co2_intensity": 18
+    "top_share": 68.1,
+    "co2_intensity": 14
   },
   "spot_price_france": {
     "price_eur_mwh": 64.55,
