@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T14:24:54.029991Z",
+  "updated_at": "2026-12-29T22:59:06.640664Z",
   "brent": {
-    "price_usd": 90.12,
+    "price_usd": 88.9,
     "date": "2026-12-29",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -9,10 +9,10 @@
     "date_label_en": "Price on Tue 29/12",
     "prev_value": 90.14,
     "prev_date": "2026-12-28",
-    "change_pct": -0.0
+    "change_pct": -1.4
   },
   "wti": {
-    "price_usd": 79.98,
+    "price_usd": 78.76,
     "date": "2026-12-29",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
@@ -20,20 +20,20 @@
     "date_label_en": "Price on Tue 29/12"
   },
   "henry_hub": {
-    "price_usd_mmbtu": 2.93,
+    "price_usd_mmbtu": 2.79,
     "date": "2026-12-29",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
     "date_label": "Cours du mar. 29/12",
     "date_label_en": "Price on Tue 29/12",
-    "price_eur_mwh": 9.36,
-    "usd_per_eur": 1.0677,
+    "price_eur_mwh": 8.93,
+    "usd_per_eur": 1.0662,
     "prev_value": 9.43,
     "prev_date": "2026-12-28",
-    "change_pct": -0.7
+    "change_pct": -5.3
   },
   "peg": {
-    "price_eur_mwh": 62.89,
+    "price_eur_mwh": 61.54,
     "date": "2026-12-29",
     "unit": "EUR/MWh",
     "source": "NaTran",
@@ -41,21 +41,20 @@
     "date_label_en": "Average on Tue 29/12",
     "prev_value": 63.01,
     "prev_date": "2026-12-28",
-    "change_pct": -0.2
+    "change_pct": -2.3
   },
   "mix_france": {
-    "date_heure": "2026-12-29T14:00:00+00:00",
+    "date_heure": "2026-12-29T22:30:00+00:00",
     "shares": {
-      "nucleaire": 68.1,
-      "eolien": 12.1,
-      "hydraulique": 9.5,
-      "solaire": 7.4,
-      "gaz": 1.6,
-      "bioenergies": 1.4
+      "nucleaire": 70.8,
+      "eolien": 20.5,
+      "hydraulique": 5.6,
+      "gaz": 1.7,
+      "bioenergies": 1.5
     },
     "top_source": "nucleaire",
-    "top_share": 68.1,
-    "co2_intensity": 14
+    "top_share": 70.8,
+    "co2_intensity": 15
   },
   "spot_price_france": {
     "price_eur_mwh": 64.55,
@@ -71,56 +70,56 @@
   "chokepoints": {
     "hormuz": {
       "portname": "Strait of Hormuz",
-      "date": "2026-12-20",
-      "age_days": 8,
-      "period_start": "2026-12-16",
+      "date": "2026-12-27",
+      "age_days": 2,
+      "period_start": "2026-12-23",
       "days_averaged": 5,
-      "n_tanker": 0.6,
-      "n_total": 4.0,
+      "n_tanker": 0.4,
+      "n_total": 2.4,
       "capacity_tanker_mt": 0.0,
       "ref_tanker": 57.4,
       "ref_total": 95.6,
       "ref_capacity_tanker_mt": 2.79,
       "ref_period": "janv.-oct. 2023",
       "pct_tanker": 1,
-      "pct_total": 4,
+      "pct_total": 3,
       "pct_capacity": 0,
       "status": "arret"
     },
     "bab_el_mandeb": {
       "portname": "Bab el-Mandeb Strait",
-      "date": "2026-12-20",
-      "age_days": 8,
-      "period_start": "2026-12-16",
+      "date": "2026-12-27",
+      "age_days": 2,
+      "period_start": "2026-12-23",
       "days_averaged": 5,
-      "n_tanker": 7.6,
-      "n_total": 29.4,
+      "n_tanker": 8.4,
+      "n_total": 25.6,
       "capacity_tanker_mt": 0.42,
       "ref_tanker": 26.2,
       "ref_total": 74.6,
       "ref_capacity_tanker_mt": 1.31,
       "ref_period": "janv.-oct. 2023",
-      "pct_tanker": 29,
-      "pct_total": 39,
+      "pct_tanker": 32,
+      "pct_total": 34,
       "pct_capacity": 32,
       "status": "ferme"
     },
     "malacca": {
       "portname": "Malacca Strait",
-      "date": "2026-12-20",
-      "age_days": 8,
-      "period_start": "2026-12-16",
+      "date": "2026-12-27",
+      "age_days": 2,
+      "period_start": "2026-12-23",
       "days_averaged": 5,
-      "n_tanker": 74.6,
-      "n_total": 216.8,
-      "capacity_tanker_mt": 2.57,
+      "n_tanker": 72.2,
+      "n_total": 212.6,
+      "capacity_tanker_mt": 2.73,
       "ref_tanker": 83.5,
       "ref_total": 219.0,
       "ref_capacity_tanker_mt": 3.53,
       "ref_period": "janv.-oct. 2023",
-      "pct_tanker": 89,
-      "pct_total": 99,
-      "pct_capacity": 73,
+      "pct_tanker": 86,
+      "pct_total": 97,
+      "pct_capacity": 77,
       "status": "fluide"
     }
   }
