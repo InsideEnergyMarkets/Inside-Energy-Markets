@@ -1,19 +1,12 @@
 {
- "updated_at": "2026-12-29T12:57:19+00:00",
+ "updated_at": "2026-12-29T21:27:29+00:00",
  "items": [
   {
-   "title": "EN DIRECT, guerre en Ukraine : le bilan de l’attaque russe à Zaporijia s’alourdit, des coupures d’électricité dans plusieurs régions d’Ukraine",
-   "url": "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-le-bilan-de-l-attaque-russe-a-zaporijia-s-alourdit-des-coupures-d-electricite-dans-plusieurs-regions-d-ukraine_6825724_3210.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-29T09:37:58+00:00"
-  },
-  {
-   "title": "Qatari gas carrier struck by unidentified objects in Strait of Hormuz",
-   "url": "https://www.aljazeera.com/news/2026/12/29/qatari-gas-carrier-struck-by-unidentified-objects-in-strait-of-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
+   "title": "U.S. natural gas pipeline exports to Mexico hit record high in 3rd quarter 2026",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=68664",
+   "source": "EIA",
    "lang": "en",
-   "date": "2026-12-29T06:37:58+00:00"
+   "date": "2026-12-29T14:00:00+00:00"
   },
   {
    "title": "Ukraine on track to connect most renewable energy in almost five years",
@@ -21,13 +14,6 @@
    "source": "The Guardian",
    "lang": "en",
    "date": "2026-12-29T06:00:42+00:00"
-  },
-  {
-   "title": "Iran war live: Araghchi calls US a threat to global peace; Hormuz ships hit",
-   "url": "https://www.aljazeera.com/news/liveblog/2026/12/29/iran-war-live-araghchi-calls-us-a-threat-to-peace-ships-hit-in-hormuz?traffic_source=rss",
-   "source": "Al Jazeera",
-   "lang": "en",
-   "date": "2026-12-29T05:45:00+00:00"
   },
   {
    "title": "Batteries électriques : au Québec, le rêve industriel tourne au fiasco",
@@ -42,6 +28,13 @@
    "source": "Le Monde",
    "lang": "fr",
    "date": "2026-12-28T05:12:00+00:00"
+  },
+  {
+   "title": "TotalEnergies continue de miser sur le GNL russe malgré l’interdiction européenne à venir",
+   "url": "https://www.lemonde.fr/economie/article/2026/12/28/totalenergies-continue-de-miser-sur-le-gnl-russe-malgre-l-interdiction-europeenne-a-venir_6826024_3234.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2026-12-28T04:45:04+00:00"
   },
   {
    "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
