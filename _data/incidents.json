@@ -1,13 +1,13 @@
 {
- "updated_at": "2026-12-29T03:09:50+00:00",
+ "updated_at": "2026-12-29T12:57:19+00:00",
  "stats": {
-  "total_30d": 50,
-  "attacks_30d": 45,
+  "total_30d": 52,
+  "attacks_30d": 47,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 21
+    "n": 22
    },
    {
     "place": "Golfe d'Oman",
@@ -17,11 +17,25 @@
    {
     "place": "Nord du golfe Persique",
     "place_en": "Northern Arabian Gulf",
-    "n": 8
+    "n": 9
    }
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-277",
+   "number": 277,
+   "date": "2026-12-29T10:55:00Z",
+   "type": "Attack",
+   "lat": 29.3522,
+   "lon": 48.9044,
+   "place": "Nord du golfe Persique",
+   "place_en": "Northern Arabian Gulf",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident 42NM south of Al Faw, Iraq. A Tanker has reported an unknown projectile exploding in close proximity to the starboard side of the vessel."
+  },
   {
    "id": "UKMTO-2026-276",
    "number": 276,
@@ -35,6 +49,20 @@
    "vessel_type_en": "Tanker",
    "vessel_name": "",
    "summary": "UKMTO has received a report of an incident 7NM north of Khasab, Oman. A verified source reports a Tanker within the Strait of Hormuz has been struck by an unknown projectile, whilst conducting an outbound transit."
+  },
+  {
+   "id": "UKMTO-2026-278",
+   "number": 278,
+   "date": "2026-12-28T18:32:00Z",
+   "type": "Attack",
+   "lat": 26.4,
+   "lon": 56.4,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident in the Strait of Hormuz. A Tanker, which was completing an outbound transit, has reported being struck on the port side by an unknown projectile, this caused a fire onboard the vessel which has since been extinguished."
   },
   {
    "id": "UKMTO-2026-275",
