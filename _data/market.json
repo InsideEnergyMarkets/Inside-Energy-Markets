@@ -1,39 +1,39 @@
 {
-  "updated_at": "2026-12-30T13:31:52.580385Z",
+  "updated_at": "2026-12-30T23:43:06.274941Z",
   "brent": {
-    "price_usd": 87.45,
+    "price_usd": 85.56,
     "date": "2026-12-30",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
-    "date_label": "Cours du mer. 30/12",
-    "date_label_en": "Price on Wed 30/12",
+    "date_label": "Dernier cours connu : mer. 30/12",
+    "date_label_en": "Last known price: Wed 30/12",
     "prev_value": 88.9,
     "prev_date": "2026-12-29",
-    "change_pct": -1.6
+    "change_pct": -3.8
   },
   "wti": {
-    "price_usd": 76.95,
+    "price_usd": 77.42,
     "date": "2026-12-30",
     "unit": "USD/baril",
     "source": "OilPriceAPI",
-    "date_label": "Cours du mer. 30/12",
-    "date_label_en": "Price on Wed 30/12"
+    "date_label": "Dernier cours connu : mer. 30/12",
+    "date_label_en": "Last known price: Wed 30/12"
   },
   "henry_hub": {
-    "price_usd_mmbtu": 2.77,
+    "price_usd_mmbtu": 2.76,
     "date": "2026-12-30",
     "unit": "USD/MMBtu",
     "source": "OilPriceAPI",
-    "date_label": "Cours du mer. 30/12",
-    "date_label_en": "Price on Wed 30/12",
-    "price_eur_mwh": 8.86,
-    "usd_per_eur": 1.0662,
+    "date_label": "Dernier cours connu : mer. 30/12",
+    "date_label_en": "Last known price: Wed 30/12",
+    "price_eur_mwh": 8.89,
+    "usd_per_eur": 1.0597,
     "prev_value": 8.93,
     "prev_date": "2026-12-29",
-    "change_pct": -0.8
+    "change_pct": -0.4
   },
   "peg": {
-    "price_eur_mwh": 61.36,
+    "price_eur_mwh": 61.11,
     "date": "2026-12-30",
     "unit": "EUR/MWh",
     "source": "NaTran",
@@ -41,32 +41,31 @@
     "date_label_en": "Average on Wed 30/12",
     "prev_value": 61.54,
     "prev_date": "2026-12-29",
-    "change_pct": -0.3
+    "change_pct": -0.7
   },
   "mix_france": {
-    "date_heure": "2026-12-30T13:15:00+00:00",
+    "date_heure": "2026-12-30T23:15:00+00:00",
     "shares": {
-      "nucleaire": 63.2,
-      "eolien": 18.9,
-      "hydraulique": 10.1,
-      "solaire": 4.8,
+      "nucleaire": 66.3,
+      "eolien": 22.6,
+      "hydraulique": 8.0,
       "gaz": 1.7,
-      "bioenergies": 1.3
+      "bioenergies": 1.4
     },
     "top_source": "nucleaire",
-    "top_share": 63.2,
-    "co2_intensity": 14
+    "top_share": 66.3,
+    "co2_intensity": 15
   },
   "spot_price_france": {
-    "price_eur_mwh": 87.09,
-    "date": "2026-12-30",
-    "date_label": "Moyenne du mer. 30/12",
-    "date_label_en": "Average for Wed 30/12",
+    "price_eur_mwh": 73.2,
+    "date": "2026-12-31",
+    "date_label": "Moyenne du jeu. 31/12",
+    "date_label_en": "Average for Thu 31/12",
     "unit": "EUR/MWh, moyenne journalière",
     "source": "RTE",
-    "prev_value": 64.55,
-    "prev_date": "2026-12-29",
-    "change_pct": 34.9
+    "prev_value": 87.09,
+    "prev_date": "2026-12-30",
+    "change_pct": -15.9
   },
   "chokepoints": {
     "hormuz": {
