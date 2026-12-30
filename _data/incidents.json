@@ -1,8 +1,8 @@
 {
- "updated_at": "2026-12-30T02:55:44+00:00",
+ "updated_at": "2026-12-30T12:09:26+00:00",
  "stats": {
-  "total_30d": 53,
-  "attacks_30d": 48,
+  "total_30d": 56,
+  "attacks_30d": 50,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
@@ -12,7 +12,7 @@
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 14
+    "n": 15
    },
    {
     "place": "Nord du golfe Persique",
@@ -22,6 +22,34 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-281",
+   "number": 281,
+   "date": "2026-12-30T07:00:00Z",
+   "type": "Attack",
+   "lat": 25.1833,
+   "lon": 56.45,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Cargo",
+   "vessel_type_en": "Cargo",
+   "vessel_name": "car carrier",
+   "summary": "UKMTO has received a report of an incident 5NM east of Fujairah, UAE. A third-party source has reported a vehicle carrier being hit by an unknown projectile causing a fire onboard."
+  },
+  {
+   "id": "UKMTO-2026-280",
+   "number": 280,
+   "date": "2026-12-30T03:25:00Z",
+   "type": "Attack",
+   "lat": 17.2667,
+   "lon": 42.3333,
+   "place": "Sud de la mer Rouge",
+   "place_en": "Southern Red Sea",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a report of an incident in the Jizan refinery, Saudi Arabia. A verified source reports a Tanker has been struck by an unknown projectile."
+  },
   {
    "id": "UKMTO-2026-279",
    "number": 279,
@@ -35,6 +63,20 @@
    "vessel_type_en": "Tanker",
    "vessel_name": "",
    "summary": "UKMTO has received a report of an incident within the Strait of Hormuz. A verified source reports a Tanker has been struck by an unknown projectile while conducting an inbound transit."
+  },
+  {
+   "id": "UKMTO-2026-282",
+   "number": 282,
+   "date": "2026-12-29T11:00:00Z",
+   "type": "Hijack",
+   "lat": 8.55,
+   "lon": 50.4,
+   "place": "Bassin somalien",
+   "place_en": "Somali Basin",
+   "vessel_type": "Boutre",
+   "vessel_type_en": "Dhow",
+   "vessel_name": "dhow",
+   "summary": "UKMTO has received a time-late report from a third-party that a fishing dhow has been boarded and seized off the coast of Durdura, Somalia by 8 unauthorized armed persons, believed to be pirates. This activity may indicate the possibility of wider PAG (Pirate Action Group) in the area."
   },
   {
    "id": "UKMTO-2026-277",
