@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-31T09:45:53+00:00",
+ "updated_at": "2026-12-31T18:01:34+00:00",
  "stats": {
   "total_30d": 55,
   "attacks_30d": 49,
@@ -22,6 +22,20 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2026-282",
+   "number": 282,
+   "date": "2026-12-31T15:45:00Z",
+   "type": "Hijack",
+   "lat": 8.55,
+   "lon": 50.4,
+   "place": "Golfe Persique",
+   "place_en": "Persian Gulf",
+   "vessel_type": "Boutre",
+   "vessel_type_en": "Dhow",
+   "vessel_name": "dhow",
+   "summary": "UKMTO has received a time-late report from a third-party that a fishing dhow has been boarded and seized off the coast of Durdura, Somalia by 8 unauthorized armed persons, believed to be pirates. This activity may indicate the possibility of wider PAG (Pirate Action Group) in the area."
+  },
   {
    "id": "UKMTO-2026-281",
    "number": 281,
@@ -63,20 +77,6 @@
    "vessel_type_en": "Tanker",
    "vessel_name": "",
    "summary": "UKMTO has received a report of an incident within the Strait of Hormuz. A verified source reports a Tanker has been struck by an unknown projectile while conducting an inbound transit."
-  },
-  {
-   "id": "UKMTO-2026-282",
-   "number": 282,
-   "date": "2026-12-29T11:00:00Z",
-   "type": "Hijack",
-   "lat": 8.55,
-   "lon": 50.4,
-   "place": "Bassin somalien",
-   "place_en": "Somali Basin",
-   "vessel_type": "Boutre",
-   "vessel_type_en": "Dhow",
-   "vessel_name": "dhow",
-   "summary": "UKMTO has received a time-late report from a third-party that a fishing dhow has been boarded and seized off the coast of Durdura, Somalia by 8 unauthorized armed persons, believed to be pirates. This activity may indicate the possibility of wider PAG (Pirate Action Group) in the area."
   },
   {
    "id": "UKMTO-2026-277",
