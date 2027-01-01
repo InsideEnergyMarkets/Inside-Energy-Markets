@@ -1,6 +1,20 @@
 {
- "updated_at": "2027-01-01T07:30:04+00:00",
+ "updated_at": "2027-01-01T16:52:40+00:00",
  "items": [
+  {
+   "title": "Nuclear plant could be built in south Wales without UK government signoff",
+   "url": "https://www.theguardian.com/environment/2027/jan/01/nuclear-plant-could-be-built-in-south-wales-without-uk-government-signoff",
+   "source": "The Guardian",
+   "lang": "en",
+   "date": "2027-01-01T13:00:20+00:00"
+  },
+  {
+   "title": "L’UE bannit le GNL russe, un embargo aux multiples enjeux pour l’Europe et la Russie",
+   "url": "https://www.lemonde.fr/economie/article/2027/01/01/l-ue-bannit-le-gnl-russe-un-embargo-aux-multiples-enjeux-pour-l-europe-et-la-russie_6826031_3235.html",
+   "source": "Le Monde",
+   "lang": "fr",
+   "date": "2027-01-01T12:30:28+00:00"
+  },
   {
    "title": "Ce qui change le 1ᵉʳ janvier pour votre budget : gel des APL, hausse du prix du gaz et du passe Navigo, nouvelles règles du cumul emploi-retraite...",
    "url": "https://www.lemonde.fr/argent/article/2027/01/01/ce-qui-change-le-1-janvier-pour-votre-budget-gel-des-apl-hausse-du-prix-du-gaz-et-du-passe-navigo-nouvelles-regles-du-cumul-emploi-retraite_6826996_1657008.html",
@@ -23,13 +37,6 @@
    "date": "2026-12-31T15:38:06+00:00"
   },
   {
-   "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
-   "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
-   "source": "Le Monde",
-   "lang": "fr",
-   "date": "2026-12-30T20:02:13+00:00"
-  },
-  {
    "title": "Pipelines bypassing Strait of Hormuz provide critical outlets for Middle East crude oil",
    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68684",
    "source": "EIA",
@@ -49,13 +56,6 @@
    "source": "The Guardian",
    "lang": "en",
    "date": "2026-12-29T06:00:42+00:00"
-  },
-  {
-   "title": "Australia’s electricity pylons are unpopular. Could a radical redesign change that?",
-   "url": "https://www.theguardian.com/environment/2026/dec/28/australias-electricity-pylons-are-unpopular-could-a-radical-redesign-change-that",
-   "source": "The Guardian",
-   "lang": "en",
-   "date": "2026-12-27T14:00:55+00:00"
   }
  ]
 }
