@@ -1,19 +1,5 @@
 [
   {
-    "date": "2026-11-01",
-    "spot_eur_mwh": 233.74,
-    "spot_source": "RTE",
-    "mix_shares": {
-      "nucleaire": 73.2,
-      "eolien": 12.5,
-      "gaz": 8.2,
-      "hydraulique": 4.3,
-      "bioenergies": 1.7
-    },
-    "peg_eur_mwh": 102.41,
-    "peg_source": "NaTran"
-  },
-  {
     "date": "2026-11-02",
     "brent_usd": 104.32,
     "brent_source": "OilPriceAPI",
@@ -1080,6 +1066,14 @@
   {
     "date": "2027-01-01",
     "spot_eur_mwh": 43.07,
-    "spot_source": "RTE"
+    "spot_source": "RTE",
+    "mix_shares": {
+      "nucleaire": 64.0,
+      "eolien": 24.9,
+      "hydraulique": 7.5,
+      "gaz": 1.7,
+      "bioenergies": 1.5,
+      "solaire": 0.3
+    }
   }
 ]

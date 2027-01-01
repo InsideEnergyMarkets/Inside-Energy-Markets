@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:02:59.148663Z",
+  "updated_at": "2027-01-01T04:59:09.701053Z",
   "brent": {
     "price_usd": 90.26,
     "date": "2026-12-31",
@@ -44,16 +44,17 @@
     "change_pct": 4.5
   },
   "mix_france": {
-    "date_heure": "2026-12-31T22:45:00+00:00",
+    "date_heure": "2027-01-01T04:30:00+00:00",
     "shares": {
-      "nucleaire": 66.2,
-      "eolien": 23.6,
-      "hydraulique": 7.0,
+      "nucleaire": 64.0,
+      "eolien": 24.9,
+      "hydraulique": 7.5,
       "gaz": 1.7,
-      "bioenergies": 1.4
+      "bioenergies": 1.5,
+      "solaire": 0.3
     },
     "top_source": "nucleaire",
-    "top_share": 66.2,
+    "top_share": 64.0,
     "co2_intensity": 15
   },
   "spot_price_france": {
@@ -71,7 +72,7 @@
     "hormuz": {
       "portname": "Strait of Hormuz",
       "date": "2026-12-27",
-      "age_days": 4,
+      "age_days": 5,
       "period_start": "2026-12-23",
       "days_averaged": 5,
       "n_tanker": 0.4,
@@ -89,7 +90,7 @@
     "bab_el_mandeb": {
       "portname": "Bab el-Mandeb Strait",
       "date": "2026-12-27",
-      "age_days": 4,
+      "age_days": 5,
       "period_start": "2026-12-23",
       "days_averaged": 5,
       "n_tanker": 8.4,
@@ -107,7 +108,7 @@
     "malacca": {
       "portname": "Malacca Strait",
       "date": "2026-12-27",
-      "age_days": 4,
+      "age_days": 5,
       "period_start": "2026-12-23",
       "days_averaged": 5,
       "n_tanker": 72.2,
