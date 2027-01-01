@@ -1,18 +1,18 @@
 {
- "updated_at": "2027-01-01T16:52:40+00:00",
+ "updated_at": "2027-01-01T23:58:49+00:00",
  "stats": {
-  "total_30d": 55,
-  "attacks_30d": 49,
+  "total_30d": 57,
+  "attacks_30d": 50,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 21
+    "n": 22
    },
    {
     "place": "Golfe d'Oman",
     "place_en": "Gulf of Oman",
-    "n": 16
+    "n": 17
    },
    {
     "place": "Nord du golfe Persique",
@@ -22,6 +22,20 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2027-1",
+   "number": 1,
+   "date": "2027-01-01T16:00:00Z",
+   "type": "Suspicious Activity",
+   "lat": 25.55,
+   "lon": 56.7,
+   "place": "Golfe d'Oman",
+   "place_en": "Gulf of Oman",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a third-party report of an incident 10NM north of Sohar, OMAN. It has been reported that an unidentified projectile landed in the sea in close proximity to a Tanker."
+  },
   {
    "id": "UKMTO-2026-283",
    "number": 283,
@@ -49,6 +63,20 @@
    "vessel_type_en": "Dhow",
    "vessel_name": "dhow",
    "summary": "UKMTO has received a time-late report from a third-party that a fishing dhow has been boarded and seized off the coast of Durdura, Somalia by 8 unauthorized armed persons, believed to be pirates. This activity may indicate the possibility of wider PAG (Pirate Action Group) in the area."
+  },
+  {
+   "id": "UKMTO-2026-2",
+   "number": 2,
+   "date": "2026-12-31T12:00:00Z",
+   "type": "Attack",
+   "lat": 26.55,
+   "lon": 56.4833,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "Tanker",
+   "vessel_type_en": "Tanker",
+   "vessel_name": "",
+   "summary": "UKMTO has received a time-late report of an incident within the Strait of Hormuz. A verified source reports a Tanker being struck by an unknown projectile while transiting the Strait of Hormuz."
   },
   {
    "id": "UKMTO-2026-281",
@@ -3801,20 +3829,6 @@
    "vessel_type_en": "",
    "vessel_name": "OTHER",
    "summary": "UKMTO is aware of significant military activity in the following areas; Arabian Gulf, Gulf of Oman, North Arabian Sea and the Strait of Hormuz. Mariners should note the potential for elevated electronic interference, including disruption to AIS and other navigational or communications systems."
-  },
-  {
-   "id": "UKMTO-2026-2",
-   "number": 2,
-   "date": "2026-02-17T10:16:00Z",
-   "type": "Suspicious Activity",
-   "lat": 12.3,
-   "lon": 43.85,
-   "place": "Bab-el-Mandeb",
-   "place_en": "Bab el-Mandeb",
-   "vessel_type": "Navire marchand",
-   "vessel_type_en": "Merchant",
-   "vessel_name": "",
-   "summary": "remove"
   },
   {
    "id": "UKMTO-2026-1",
