@@ -1,13 +1,13 @@
 {
- "updated_at": "2027-01-01T23:58:49+00:00",
+ "updated_at": "2027-01-02T06:57:27+00:00",
  "stats": {
-  "total_30d": 57,
+  "total_30d": 58,
   "attacks_30d": 50,
   "top_places": [
    {
     "place": "Détroit d'Ormuz",
     "place_en": "Strait of Hormuz",
-    "n": 22
+    "n": 23
    },
    {
     "place": "Golfe d'Oman",
@@ -22,6 +22,20 @@
   ]
  },
  "items": [
+  {
+   "id": "UKMTO-2027-28082036",
+   "number": 28082036,
+   "date": "2027-01-02T12:00:00Z",
+   "type": "Advisory",
+   "lat": 26.55,
+   "lon": 56.4833,
+   "place": "Détroit d'Ormuz",
+   "place_en": "Strait of Hormuz",
+   "vessel_type": "",
+   "vessel_type_en": "",
+   "vessel_name": "",
+   "summary": "UKMTO is aware of significant military activity in the Strait of Hormuz. Mariners should note the potential for elevated electronic interference, including disruption to AIS and other navigational or communications systems. Vessels are advised to transit with caution and report any suspicious…"
+  },
   {
    "id": "UKMTO-2027-1",
    "number": 1,
