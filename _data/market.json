@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T04:32:22.362742Z",
+  "updated_at": "2027-01-02T12:54:39.854019Z",
   "brent": {
     "price_usd": 90.26,
     "date": "2026-12-31",
@@ -33,29 +33,29 @@
     "change_pct": -2.1
   },
   "peg": {
-    "price_eur_mwh": 62.74,
-    "date": "2027-01-01",
+    "price_eur_mwh": 71.73,
+    "date": "2027-01-02",
     "unit": "EUR/MWh",
     "source": "NaTran",
-    "date_label": "Moyenne du ven. 01/01",
-    "date_label_en": "Average on Fri 01/01",
-    "prev_value": 63.81,
-    "prev_date": "2026-12-31",
-    "change_pct": -1.7
+    "date_label": "Moyenne du sam. 02/01",
+    "date_label_en": "Average on Sat 02/01",
+    "prev_value": 62.74,
+    "prev_date": "2027-01-01",
+    "change_pct": 14.3
   },
   "mix_france": {
-    "date_heure": "2027-01-02T04:15:00+00:00",
+    "date_heure": "2027-01-02T12:30:00+00:00",
     "shares": {
-      "nucleaire": 78.8,
-      "eolien": 8.6,
-      "hydraulique": 8.6,
-      "gaz": 2.1,
-      "bioenergies": 1.6,
-      "solaire": 0.3
+      "nucleaire": 68.3,
+      "solaire": 11.5,
+      "hydraulique": 8.7,
+      "eolien": 7.7,
+      "gaz": 2.4,
+      "bioenergies": 1.4
     },
     "top_source": "nucleaire",
-    "top_share": 78.8,
-    "co2_intensity": 17
+    "top_share": 68.3,
+    "co2_intensity": 18
   },
   "spot_price_france": {
     "price_eur_mwh": 121.19,
